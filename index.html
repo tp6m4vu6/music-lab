@@ -6,6 +6,27 @@
 <meta name="color-scheme" content="dark">
 <title>音樂製作知識庫｜Music Lab</title>
 <link rel="stylesheet" href="./assets/styles.css">
+<style>
+#dawVisualGuide{margin-bottom:18px}
+.daw-topic-list{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.daw-walk-layout{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:20px;align-items:start}
+.daw-frame{border:1px solid #515d70;border-radius:9px;overflow:hidden;background:#161b24;cursor:zoom-in}
+.daw-frame svg,.daw-frame img{display:block;width:100%;height:auto}
+.daw-legend{font-size:12px!important;margin:8px 0!important}
+.daw-step-panel{padding:14px;border:1px solid #444e60;border-radius:10px;min-width:0}
+.daw-step-panel h3{margin-top:8px}
+.daw-progress{display:flex;flex-wrap:wrap;gap:6px;margin:15px 0}
+.daw-step-list{font-size:13px;margin-top:15px!important}
+.daw-current{color:#ffc36b;font-weight:700}
+#dawVisualGuide button:disabled{opacity:.4;cursor:not-allowed}
+.daw-photo{position:relative}
+.daw-mark{position:absolute;border:3px solid #ffb64c;border-radius:6px;pointer-events:none;box-sizing:border-box}
+.daw-mark b{position:absolute;left:-8px;top:-10px;background:#ffb64c;color:#171d27;border-radius:50%;padding:2px 6px}
+.daw-zoom-dialog{width:min(1200px,94vw);max-width:94vw;max-height:92vh;background:#161b24;color:#e2e8f0;border:1px solid #515d70;border-radius:12px;padding:12px}
+.daw-zoom-dialog::backdrop{background:rgba(0,0,0,.8)}
+.daw-zoom-dialog>.button{margin-bottom:10px}
+@media(max-width:900px){.daw-walk-layout{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="shell">
@@ -127,6 +148,7 @@
  <section id="view-daw" class="view">
   <div class="section-head"><div><div class="eyebrow">DAW WORKFLOW · STUDIO ONE PRO 7</div><h2>DAW 教學</h2><p>從歌曲分類、素材庫到可重複使用的音軌設定，把每次練習累積成自己的創作資產。</p></div><button class="button ghost small" onclick="openNote('DAW 教學')">＋ 添加 DAW 筆記</button></div>
   <div class="callout"><strong>管理原則：</strong>完整歌曲按照製作進度分類；可重複使用的素材按照音樂元素與曲風分類；音色與效果器設定則使用 Preset。不必把所有資訊塞進檔名。以下以 Studio One Pro 7 / 7.1 為基準，選單可能因語言、版本或自訂介面而異。</div>
+  <div class="card" id="dawVisualGuide"><p>載入圖解教學…</p></div>
   <div class="section-head"><div><h2>Studio One 歌曲與素材分類管理</h2><p>先建立最小可用的工作流程，再隨作品增加擴充分類。</p></div></div>
   <div class="grid two">
    <div class="card"><div class="chips"><span class="chip mint">01 · 歌曲管理</span><span class="chip">Start Page</span></div><h3>歌曲資料夾與 Pin 置頂</h3><p>管理完整 .song 文件，而不是把每個小練習都混在近期清單裡。</p><ol class="reclist"><li>開啟 Start Page，切換 Songs 分頁。</li><li>使用新增資料夾控制項建立分類。</li><li>拖曳文件圖示到資料夾，或右鍵選 Move to Folder。</li><li>將滑鼠移到文件名稱左側，使用 Pin 圖示固定本週作品。</li></ol><div class="panel"><strong>建議分類</strong><div class="text-explain">01_Inbox · 靈感／Loop<br>02_WIP · 製作中<br>03_Practice · 技巧練習<br>04_Finished · 完成作品<br>05_Released · 已發行<br>99_Archive · 封存</div></div><p class="dim">Start Page 的資料夾階層會對應實際檔案系統。移動前備份完整歌曲及媒體，移動後重新開啟確認音檔沒有遺失。Studio One 的 Project 是母帶製作文件，不是一般編曲 Song 的同義詞。</p></div>
@@ -172,5 +194,6 @@
 <div id="modalRoot"></div><div id="toast" class="toast"></div>
 <script src="./assets/content.js"></script>
 <script src="./assets/app.js"></script>
+<script src="./assets/daw-guide.js"></script>
 </body>
 </html>
