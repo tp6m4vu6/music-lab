@@ -1,6 +1,6 @@
-const CATEGORIES=['樂理與調式','合成器教學','節奏與曲風','編曲與歌曲分析','混音與音色','插件與資源','其他'];
-const routeCategories={theory:'樂理與調式',progressions:'樂理與調式',synth:'合成器教學',groove:'節奏與曲風',arrangement:'編曲與歌曲分析',mix:'混音與音色',resources:'插件與資源'};
-const modules=[['theory','♬','樂理與調式','調式亮暗、和弦、次屬與 Voice Leading'],['progressions','♫','和弦進行','經典進行、12 主音、BPM 與多種合成樂器音色試聽'],['synth','▥','合成器教學','音色製作教學與 Serum → Vital 對照，共用一個入口'],['groove','◉','節奏與曲風','Funk、Acid Jazz、UK Garage 與切分'],['arrangement','▦','編曲與歌曲分析','歌曲結構、K-pop 音色拆解、Loop'],['mix','≋','混音與音色','EQ、音量、Pan、Reverb、Sidechain'],['resources','↗','插件與資源','免費工具、教學、Preset 與收藏'],['articles','▤','主題教材','GitHub 內容管理：K-pop、樂理與合成器教學']];
+const CATEGORIES=['樂理與調式','合成器教學','DAW 教學','節奏與曲風','編曲與歌曲分析','混音與音色','插件與資源','其他'];
+const routeCategories={theory:'樂理與調式',progressions:'樂理與調式',synth:'合成器教學',daw:'DAW 教學',groove:'節奏與曲風',arrangement:'編曲與歌曲分析',mix:'混音與音色',resources:'插件與資源'};
+const modules=[['theory','♬','樂理與調式','調式亮暗、和弦、次屬與 Voice Leading'],['progressions','♫','和弦進行','經典進行、12 主音、BPM 與多種合成樂器音色試聽'],['synth','▥','合成器教學','音色製作教學與 Serum → Vital 對照，共用一個入口'],['daw','▣','DAW 教學','Studio One Pro 7：歌曲分類、Start Page、Browser、Musicloop、Track Preset、Song Notes、Song Template、版本與素材庫'],['groove','◉','節奏與曲風','Funk、Acid Jazz、UK Garage 與切分'],['arrangement','▦','編曲與歌曲分析','歌曲結構、K-pop 音色拆解、Loop'],['mix','≋','混音與音色','EQ、音量、Pan、Reverb、Sidechain'],['resources','↗','插件與資源','免費工具、教學、Preset 與收藏'],['articles','▤','主題教材','GitHub 內容管理：K-pop、樂理與合成器教學']];
 const ROOT_OPTIONS=[
  {pc:0,label:'C',names:['C']},{pc:1,label:'C♯ / D♭',names:['D♭','C♯']},
  {pc:2,label:'D',names:['D']},{pc:3,label:'D♯ / E♭',names:['E♭','D♯']},
