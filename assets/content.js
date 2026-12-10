@@ -1,6 +1,6 @@
 const CATEGORIES=['樂理與調式','合成器教學','DAW 教學','節奏與曲風','編曲與歌曲分析','混音與音色','插件與資源','其他'];
 const routeCategories={theory:'樂理與調式',progressions:'樂理與調式',synth:'合成器教學',daw:'DAW 教學',groove:'節奏與曲風',arrangement:'編曲與歌曲分析',mix:'混音與音色',resources:'插件與資源'};
-const modules=[['theory','♬','樂理與調式','調式亮暗、和弦、次屬與 Voice Leading'],['progressions','♫','和弦進行','經典進行、12 主音、BPM 與多種合成樂器音色試聽'],['synth','▥','合成器教學','音色製作教學與 Serum → Vital 對照，共用一個入口'],['daw','▣','DAW 教學','Studio One Pro 7：歌曲分類、Start Page、Browser、Musicloop、Track Preset、Song Notes、Song Template、版本與素材庫'],['groove','◉','節奏與曲風','Funk、Acid Jazz、UK Garage 與切分'],['arrangement','▦','編曲與歌曲分析','歌曲結構、K-pop 音色拆解、Loop'],['mix','≋','混音與音色','EQ、音量、Pan、Reverb、Sidechain'],['resources','↗','插件與資源','免費工具、教學、Preset 與收藏'],['articles','▤','主題教材','GitHub 內容管理：K-pop、樂理與合成器教學']];
+const modules=[['theory','♬','樂理與調式','調式亮暗、和弦、次屬與 Voice Leading'],['progressions','♫','和弦進行','經典進行、12 主音、BPM 與多種合成樂器音色試聽'],['synth','▥','合成器教學','音色製作教學與 Serum → Vital 對照，共用一個入口'],['daw','▣','DAW 教學','Studio One Pro 7：歌曲分類、Start Page、Browser、Musicloop、Track Preset、Song Notes、Song Template、版本與素材庫'],['groove','◉','節奏與曲風','Funk、Acid Jazz、UK Garage、Neoperreo 與 Dembow'],['arrangement','▦','編曲與歌曲分析','歌曲結構、K-pop 音色拆解、Loop'],['mix','≋','混音與音色','EQ、音量、Pan、Reverb、Sidechain'],['resources','↗','插件與資源','免費工具、教學、Preset 與收藏'],['articles','▤','主題教材','GitHub 內容管理：K-pop、樂理與合成器教學']];
 const ROOT_OPTIONS=[
  {pc:0,label:'C',names:['C']},{pc:1,label:'C♯ / D♭',names:['D♭','C♯']},
  {pc:2,label:'D',names:['D']},{pc:3,label:'D♯ / E♭',names:['E♭','D♯']},
@@ -63,6 +63,7 @@ const RECIPES=[
  {title:'Warm Keys / Pad',tag:'Acid Jazz · Warm',desc:'溫暖且柔和的合成鍵盤音色；不等同真實 Rhodes 取樣。',steps:['OSC 1 用較柔和波形，例如 Sine + 少量其他諧波','設略慢 Attack、適度 Release','低通濾波削弱刺耳高頻，調整 Velocity','加少量 Chorus 和短 Reverb，保留主體清晰','要更像真實 Rhodes，考慮使用專用電鋼琴插件']}
 ];
 const GROOVES=[
+ {name:'Neoperreo',tag:'Dembow · 實驗電子',desc:'與 Reggaeton／Perreo 文化和網路 DIY 社群相連；常將可舞動的節奏結合電子音色與處理過的人聲。詭異、失真是可能的表情，並非必要條件。',task:'學習入口：下方 Neoperreo 筆記與 Daoko〈TACTIC〉分析。先保留鼓的重心，只改一個 Synth 聲部的質感，驗證律動與不安感能否共存。'},
  {name:'Funk',tag:'切分 · Pocket',desc:'重視 Bass、Kick、Snare、吉他或 Keys 的對話；空隙和休止能讓切分更有力量。',task:'練習：固定 Drum，在第 3 拍附近將 Bass 提前半拍，聽重音怎麼改變。'},
  {name:'Acid Jazz',tag:'Funk × Jazz × Soul',desc:'常把 Funk 的律動結合 Jazz 的和聲與電鋼琴質感；不只取決於使用哪一件樂器。',task:'練習：同一 Groove 加入 Rhodes 7th / 9th 和弦，比較明暗和流動感。'},
  {name:'UK Garage',tag:'2-step · Swing',desc:'常見 2-step 鼓組、Shuffle / Swing 和切分的電子 Bass；重點在鼓組排列與擺動感。',task:'練習：保留 Bass，改成 2-step Kick / Snare 與 Swing Hi-hat，做 A/B 對比。'}
