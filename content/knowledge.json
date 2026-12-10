@@ -1,0 +1,93 @@
+[
+  {
+    "id": "neoperreo-core",
+    "category": "節奏與曲風",
+    "type": "曲風介紹",
+    "title": "Neoperreo：可舞動的骨架 × 實驗電子質感",
+    "summary": "以 Reggaeton／Perreo 的身體律動與 Dembow 節奏語彙為基礎，結合網路 DIY、電子音色、處理人聲與地下俱樂部文化。陰暗、失真或混亂是可能的表情，不是必要條件。",
+    "emotion": "熟悉的律動讓身體能跟隨；陌生、粗糙或不穩定的音色增加危險、誘惑與失序感。",
+    "application": "先固定 4 小節鼓與 Bass，只讓一條 Synth 或背景人聲承擔失真、濾波或空間變化，確認實驗感沒有破壞 Groove。",
+    "status": "曲風資料已查證；情緒為本次聆聽詮釋",
+    "sourceArticleId": "neoperreo-dembow-lab",
+    "sourceTitle": "Neoperreo：身體跟著搖擺，音色走向失序",
+    "tags": ["Neoperreo", "Dembow", "Reggaeton"]
+  },
+  {
+    "id": "tactic-reggaeton-to-dnb",
+    "category": "節奏與曲風",
+    "type": "節奏轉換",
+    "title": "雷鬼頓式半拍律動 → Drum & Bass",
+    "summary": "〈TACTIC〉由較稀疏、沉重的雷鬼頓式半拍律動切入密集的 Drum & Bass 副歌。這項轉換由 TeddyLoid 在製作訪談中確認。",
+    "emotion": "前段形成緊張與等待；副歌的密集鼓組帶來疾走、亢奮與釋放。",
+    "application": "先用相同 BPM 比較稀疏與密集兩套鼓組，保留共同 Hook 或音色，再判斷是否需要改速度。",
+    "status": "製作者訪談已確認",
+    "sourceArticleId": "daoko-tactic-emotion-analysis",
+    "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
+    "tags": ["Halftime", "Drum & Bass", "段落對比"]
+  },
+  {
+    "id": "tactic-space-before-impact",
+    "category": "編曲與歌曲分析",
+    "type": "段落能量",
+    "title": "留白不是空白：用短暫抽離放大下一個落點",
+    "summary": "副歌前若暫時抽掉鼓、Bass 或背景密度，聽者會先失去重心；完整編制回歸時，衝擊和 Hook 的存在感會被放大。原曲休止長度仍待逐拍核對。",
+    "emotion": "懸空、等待、壓力集中，接著轉為爆發與釋放。",
+    "application": "在自己的 8 小節 Loop，只改第 4 小節末尾半拍：保留版與抽離版各匯出一次，比較第 5 小節的衝擊。",
+    "status": "編曲原理可用；原曲細節待核對",
+    "sourceArticleId": "daoko-tactic-emotion-analysis",
+    "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
+    "tags": ["留白", "轉場", "能量"]
+  },
+  {
+    "id": "tactic-texture-continuity",
+    "category": "編曲與歌曲分析",
+    "type": "風格融合",
+    "title": "節奏可以換，音色世界觀要有共同線索",
+    "summary": "歌曲可在 Reggaeton、Drum & Bass 與帶有 Trap 感的段落之間切換，只要核心人聲、電子質感、音色語彙或 Hook 持續出現，整體仍會像同一個世界。",
+    "emotion": "身體運動方式不斷改變，但危險而迷人的詭異感持續存在。",
+    "application": "跨曲風編排時固定一個共同元素，例如人聲處理、短促 Synth Motif 或同一組 FX，再改變鼓組與密度。",
+    "status": "根據本次段落分析整理",
+    "sourceArticleId": "daoko-tactic-emotion-analysis",
+    "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
+    "tags": ["曲風切換", "音色統一", "Hook"]
+  },
+  {
+    "id": "tactic-bridge-contrast",
+    "category": "編曲與歌曲分析",
+    "type": "配器與情緒",
+    "title": "電子高壓後改用自然、延展音色",
+    "summary": "在強烈電子段落後減少鼓與粗糙質感，讓吉他、弦樂或其他較自然、延展的音色成為焦點，可形成明顯的情緒反差。實際樂器仍待核對。",
+    "emotion": "從外放與危險轉為抽離、脆弱、哀傷或回憶感。",
+    "application": "固定同一組和聲，做電子高密度版與節奏減法／自然音色版，確認情緒變化來自配器而非換和弦。",
+    "status": "情緒與配器推論；樂器辨識待核對",
+    "sourceArticleId": "daoko-tactic-emotion-analysis",
+    "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
+    "tags": ["Bridge", "配器減法", "反差"]
+  },
+  {
+    "id": "tactic-stereo-voice",
+    "category": "混音與音色",
+    "type": "空間設計",
+    "title": "低頻定中心，人聲在左右空間游移",
+    "summary": "穩定、低沉的中心聲響可建立身體脈搏；左右移動或分層的人聲讓空間變得不穩定。具體使用 Pan、Delay 或疊層仍需核對。",
+    "emotion": "像被召喚進陌生領域：身體有重心，注意力卻被聲音從兩側拉走。",
+    "application": "固定中心低頻，比較人聲置中、左右交替與短 Delay 三版；匹配音量後判斷哪版最有包圍感。",
+    "status": "空間效果待確認；情緒關係可實測",
+    "sourceArticleId": "daoko-tactic-emotion-analysis",
+    "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
+    "tags": ["Stereo", "Pan", "人聲空間"]
+  },
+  {
+    "id": "tactic-rough-texture",
+    "category": "混音與音色",
+    "type": "質感控制",
+    "title": "粗糙質感負責不安，節奏骨架負責可舞動",
+    "summary": "破碎、金屬或粗糙的聲音可能來自原始音色、取樣、濾波、失真或多重處理；在未確認效果鏈前，應記錄聽感與功能，不直接斷定插件。",
+    "emotion": "節奏仍能搖擺，但音色讓它帶有危險、失控與著魔感。",
+    "application": "固定 MIDI 與音量，只比較乾淨、濾波自動化、輕度失真三版；記錄哪個改動增加不安且不遮住鼓。",
+    "status": "聲音功能已整理；處理方式待核對",
+    "sourceArticleId": "daoko-tactic-emotion-analysis",
+    "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
+    "tags": ["Distortion", "Texture", "實驗電子"]
+  }
+]
