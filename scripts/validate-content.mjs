@@ -4,6 +4,8 @@ const root = new URL('../', import.meta.url);
 const readJson = async (path) => JSON.parse(await readFile(new URL(path, root), 'utf8'));
 const articles = await readJson('content/articles.json');
 const knowledge = await readJson('content/knowledge.json');
+const genreMap = await readJson('content/genres.json');
+const theoryMap = await readJson('content/theory-map.json');
 const errors = [];
 
 function requireFields(item, fields, label) {
@@ -48,10 +50,32 @@ for (const card of knowledge) {
   }
 }
 
+const genreIds = checkUnique(genreMap.genres || [], '曲風節點');
+for (const genre of genreMap.genres || []) {
+  requireFields(genre, ['id', 'name', 'type', 'origin', 'style', 'elements', 'priority', 'tags', 'galaxy'], `曲風 ${genre.id || '(無 id)'}`);
+  if (!Array.isArray(genre.elements) || !Array.isArray(genre.tags)) errors.push(`曲風 ${genre.id} elements/tags 必須是陣列`);
+  if (genre.galaxy && (!Number.isFinite(genre.galaxy.x) || !Number.isFinite(genre.galaxy.y))) errors.push(`曲風 ${genre.id} 星系座標不完整`);
+}
+for (const [kind, relations] of Object.entries(genreMap.relations || {})) {
+  for (const relation of relations) {
+    if (!genreIds.has(relation.from) || !genreIds.has(relation.to)) errors.push(`曲風關係 ${kind} 找不到節點：${relation.from} → ${relation.to}`);
+  }
+}
+const evolutionIds = checkUnique(genreMap.evolution?.nodes || [], '演化節點');
+const eraIds = new Set((genreMap.evolution?.eras || []).map(era => era.id));
+for (const node of genreMap.evolution?.nodes || []) if (!eraIds.has(node.era)) errors.push(`演化節點 ${node.id} 年代不存在：${node.era}`);
+for (const edge of genreMap.evolution?.edges || []) if (!evolutionIds.has(edge.from) || !evolutionIds.has(edge.to)) errors.push(`演化關係找不到節點：${edge.from} → ${edge.to}`);
+checkUnique(theoryMap.categories || [], '理論分類');
+for (const category of theoryMap.categories || []) {
+  requireFields(category, ['id', 'name', 'concepts'], `理論分類 ${category.id || '(無 id)'}`);
+  if (!Array.isArray(category.concepts) || !category.concepts.length) errors.push(`理論分類 ${category.id} concepts 不可為空`);
+}
+if ((theoryMap.circleOfFifths?.keys || []).length !== 12) errors.push('五度圈必須有 12 個調性位置');
+
 if (errors.length) {
   console.error('Music Lab content validation failed:');
   for (const error of errors) console.error(`- ${error}`);
   process.exit(1);
 }
 
-console.log(`Music Lab content OK: ${articles.length} articles, ${knowledge.length} knowledge cards.`);
+console.log(`Music Lab content OK: ${articles.length} articles, ${knowledge.length} knowledge cards, ${genreMap.genres.length} genre nodes, ${theoryMap.categories.length} theory categories.`);
