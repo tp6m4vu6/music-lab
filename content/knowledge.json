@@ -10,7 +10,19 @@
     "status": "曲風資料已查證；情緒為本次聆聽詮釋",
     "sourceArticleId": "neoperreo-dembow-lab",
     "sourceTitle": "Neoperreo：身體跟著搖擺，音色走向失序",
-    "tags": ["Neoperreo", "Dembow", "Reggaeton"]
+    "tags": [
+      "Neoperreo",
+      "Dembow",
+      "Reggaeton"
+    ],
+    "practicePrompt": "固定 4 小節鼓與 Bass，只改一條 Synth 的失真或 Filter，A/B 判斷 Groove 是否還在。",
+    "usedInOwnWork": false,
+    "useCount": 0,
+    "lastUsedAt": null,
+    "relatedIds": [
+      "neoperreo-dembow-lab"
+    ],
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "tactic-reggaeton-to-dnb",
@@ -23,7 +35,19 @@
     "status": "製作者訪談已確認",
     "sourceArticleId": "daoko-tactic-emotion-analysis",
     "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
-    "tags": ["Halftime", "Drum & Bass", "段落對比"]
+    "tags": [
+      "Halftime",
+      "Drum & Bass",
+      "段落對比"
+    ],
+    "practicePrompt": "同一 BPM 做稀疏與密集兩套鼓，保留共同 Hook，比較段落能量。",
+    "usedInOwnWork": false,
+    "useCount": 0,
+    "lastUsedAt": null,
+    "relatedIds": [
+      "daoko-tactic-emotion-analysis"
+    ],
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "tactic-space-before-impact",
@@ -36,7 +60,19 @@
     "status": "編曲原理可用；原曲細節待核對",
     "sourceArticleId": "daoko-tactic-emotion-analysis",
     "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
-    "tags": ["留白", "轉場", "能量"]
+    "tags": [
+      "留白",
+      "轉場",
+      "能量"
+    ],
+    "practicePrompt": "8 小節 Loop 只改第 4 小節末尾半拍，比較保留與抽離兩版。",
+    "usedInOwnWork": false,
+    "useCount": 0,
+    "lastUsedAt": null,
+    "relatedIds": [
+      "daoko-tactic-emotion-analysis"
+    ],
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "tactic-texture-continuity",
@@ -49,7 +85,19 @@
     "status": "根據本次段落分析整理",
     "sourceArticleId": "daoko-tactic-emotion-analysis",
     "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
-    "tags": ["曲風切換", "音色統一", "Hook"]
+    "tags": [
+      "曲風切換",
+      "音色統一",
+      "Hook"
+    ],
+    "practicePrompt": "固定一個人聲處理或 Synth Motif，只換鼓組與密度。",
+    "usedInOwnWork": false,
+    "useCount": 0,
+    "lastUsedAt": null,
+    "relatedIds": [
+      "daoko-tactic-emotion-analysis"
+    ],
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "tactic-bridge-contrast",
@@ -62,7 +110,19 @@
     "status": "情緒與配器推論；樂器辨識待核對",
     "sourceArticleId": "daoko-tactic-emotion-analysis",
     "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
-    "tags": ["Bridge", "配器減法", "反差"]
+    "tags": [
+      "Bridge",
+      "配器減法",
+      "反差"
+    ],
+    "practicePrompt": "同一和聲做電子高密度版與自然延展版，確認情緒差異來自配器。",
+    "usedInOwnWork": false,
+    "useCount": 0,
+    "lastUsedAt": null,
+    "relatedIds": [
+      "daoko-tactic-emotion-analysis"
+    ],
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "tactic-stereo-voice",
@@ -75,7 +135,19 @@
     "status": "空間效果待確認；情緒關係可實測",
     "sourceArticleId": "daoko-tactic-emotion-analysis",
     "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
-    "tags": ["Stereo", "Pan", "人聲空間"]
+    "tags": [
+      "Stereo",
+      "Pan",
+      "人聲空間"
+    ],
+    "practicePrompt": "固定中心低頻，比較人聲置中、左右交替與短 Delay 三版。",
+    "usedInOwnWork": false,
+    "useCount": 0,
+    "lastUsedAt": null,
+    "relatedIds": [
+      "daoko-tactic-emotion-analysis"
+    ],
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "tactic-rough-texture",
@@ -88,6 +160,44 @@
     "status": "聲音功能已整理；處理方式待核對",
     "sourceArticleId": "daoko-tactic-emotion-analysis",
     "sourceTitle": "Daoko〈TACTIC〉：從詭異搖擺到失控釋放",
-    "tags": ["Distortion", "Texture", "實驗電子"]
+    "tags": [
+      "Distortion",
+      "Texture",
+      "實驗電子"
+    ],
+    "practicePrompt": "固定 MIDI 與音量，比較乾淨、濾波自動化、輕度失真三版。",
+    "usedInOwnWork": false,
+    "useCount": 0,
+    "lastUsedAt": null,
+    "relatedIds": [
+      "daoko-tactic-emotion-analysis"
+    ],
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "iv-v-vi-i-delayed-resolution",
+    "category": "和弦進行",
+    "type": "和聲情緒",
+    "title": "IV–V–vi–I：把解決延後一點",
+    "summary": "V 先落到 vi 而不是直接回 I，讓明亮的期待多停留一格；最後回到 I 後又能接回 IV，形成不真正結束的循環。",
+    "emotion": "夜晚、等待、回憶；表面順耳，仔細聽有一點還沒說完的溫柔。",
+    "application": "用 C–D–Em–G 做 8 小節，根音唱 4→5→6→1；只改最後一個和弦或 Bass 落點，A/B 判斷安慰與遺憾的差別。",
+    "status": "和聲原理可用；尚未記錄在自己作品中的使用結果",
+    "sourceArticleId": "iv-v-vi-i-night-loop",
+    "sourceTitle": "IV–V–vi–I：一直往前、但不真正結束",
+    "tags": [
+      "IV-V-vi-I",
+      "J-pop",
+      "夜晚",
+      "未完成感"
+    ],
+    "practicePrompt": "20 分鐘內完成 8 小節佔位版，只選一種改編並決定保留或撤回。",
+    "usedInOwnWork": false,
+    "useCount": 0,
+    "lastUsedAt": null,
+    "relatedIds": [
+      "iv-v-vi-i-night-loop"
+    ],
+    "updatedAt": "2026-12-16"
   }
 ]

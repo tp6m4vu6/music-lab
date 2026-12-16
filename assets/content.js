@@ -81,6 +81,7 @@ const MIX=[
 // All four-beat chords are examples, not transcriptions of named copyrighted works.
 const PROGRESSION_PRESETS=[
  {id:'pop-1564',name:'萬用流行｜1–5–6–4',genre:'Pop / K-pop',tonality:'major',desc:'穩定、明亮又帶一點情緒；常見於流行歌主歌與副歌。',steps:[[0,'maj','I'],[7,'maj','V'],[9,'min','vi'],[5,'maj','IV']]},
+ {id:'jpop-4561',name:'夜晚循環｜4–5–6–1',genre:'J-pop / Ballad / Night Pop',tonality:'major',desc:'IV → V → vi → I。G 大調是 C → D → Em → G；V 先落到 vi 延後解決，最後回 I 又能接回 IV，適合一直往前、卻不真正結束的夜晚感。',steps:[[5,'maj','IV'],[7,'maj','V'],[9,'min','vi'],[0,'maj','I']]},
  {id:'jpop-oudou',name:'王道進行｜4–5–3–6',genre:'J-pop / Anime / K-pop',tonality:'major',desc:'J-pop 經典 4536：IV → V → iii → vi。C 大調是 F → G → Em → Am，先明亮再帶出淡淡感傷。可與原有 City Pop 的七和弦版本比較。',steps:[[5,'maj','IV'],[7,'maj','V'],[4,'min','iii'],[9,'min','vi']]},
  {id:'marusa-full',name:'丸サ進行｜完整版',genre:'J-pop / Acid Jazz / Soul',tonality:'major',desc:'IVmaj7 → III7 → vi7 → v7 → I7。C 大調：Fmaj7 → E7 → Am7 → Gm7 → C7。最後 Gm7、C7 各半小節，構成回到 Fmaj7 的 ii–V。',steps:[[5,'maj7','IVmaj7'],[4,'7','III7'],[9,'m7','vi7'],[7,'m7','v7',2],[0,'7','I7',2]]},
  {id:'marusa-short',name:'丸サ進行｜四和弦版',genre:'J-pop / Soul / City Pop',tonality:'major',desc:'精簡版 IVmaj7 → III7 → vi7 → I7。C 大調：Fmaj7 → E7 → Am7 → C7。E7 是通往 Am 的次屬和弦，C7 則把和聲帶回 Fmaj7。',steps:[[5,'maj7','IVmaj7'],[4,'7','III7'],[9,'m7','vi7'],[0,'7','I7']]},
@@ -109,10 +110,27 @@ const PROGRESSION_INSTRUMENTS=[
 
 const RESOURCES=[
  ['Vital 官方網站','免費與付費方案、安裝及插件資訊','https://vital.audio/'],
- ['Vital 官方說明','Vital 操作與功能文件入口','https://vital.audio/'],
  ['Xfer Records / Serum','Serum 官方資訊，確認版本與介面差異','https://xferrecords.com/products/serum'],
  ['YouTube：Vital K-pop Sound Design','搜尋 K-pop 歌曲音色還原教學','https://www.youtube.com/results?search_query=Vital+Kpop+sound+design+tutorial'],
  ['YouTube：Serum K-pop Remake','用 Serum 歌曲教學練習改成 Vital','https://www.youtube.com/results?search_query=Serum+Kpop+sound+design+remake'],
  ['YouTube：Jazen Sounds Vital','偏向「每次做一種聲音」的合成器教學','https://www.youtube.com/results?search_query=Jazen+Sounds+Vital+sound+design'],
  ['Studio One / Fender Studio Pro','DAW 官方產品與學習入口','https://www.presonus.com/']
+];
+const DAW_SEARCH_TOPICS=[
+ ['歌曲資料夾與置頂','Studio One Start Page Songs Pin Move to Folder 分類'],
+ ['Browser 自訂素材庫','Studio One Browser Files Music Library New Tab From Here'],
+ ['Musicloop 演奏素材','Studio One Musicloop MIDI Instrument Part 預聽'],
+ ['Track Preset','Studio One Track Preset 音軌設定 效果器 路由'],
+ ['Song Notes','Studio One Song Information Song Notes Track Notes'],
+ ['Song Template','Studio One Song Template 模板 每週創作'],
+ ['版本管理與備份','Studio One Save New Version Restore Version Save to New Folder'],
+ ['Folder Track 與段落','Studio One Folder Track Arranger Track Intro Verse Chorus']
+];
+const PROBLEM_GUIDES=[
+ {problem:'打開 DAW 腦袋空白',hint:'先用現成和聲骨架，只選一個改編',view:'progressions',keywords:'空白 開始 沒靈感 和弦進行 IV V vi I'},
+ {problem:'副歌沒有起來',hint:'先檢查留白、密度與落點，不要急著加更多聲音',view:'arrangement',keywords:'副歌 Hook 能量 留白 轉場 爆發'},
+ {problem:'旋律很無聊',hint:'先改節奏停頓與尾音，再考慮換音高',view:'arrangement',keywords:'旋律 Topline 動機 重複 尾音 無聊'},
+ {problem:'轉場很硬',hint:'用短暫抽離、共同音色線索或密度變化連接段落',view:'arrangement',keywords:'轉場 Bridge 段落 留白 音色統一'},
+ {problem:'聲音太兇或太髒',hint:'固定 MIDI 與音量，只比較濾波與失真程度',view:'mix',keywords:'粗糙 失真 Filter 刺耳 太兇 質感'},
+ {problem:'不知道 Serum 參數在 Vital 哪裡',hint:'直接查 OSC、Filter、ENV、LFO、FX 對照',view:'synth',synthPanel:'reference',keywords:'Serum Vital 參數 對照 OSC Filter LFO'}
 ];
