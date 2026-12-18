@@ -1089,6 +1089,34 @@
         "system": false
       },
       "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "pluggnb",
+      "name": "Pluggnb",
+      "type": "當代 Trap／R&B 分支",
+      "origin": "2010 年代中期 Plugg 由亞特蘭大 BeatPluggz 等製作人推廣，約 2017–2020 年與當代 R&B 結合形成 Pluggnb。",
+      "style": "稀疏半拍鼓組與前方彈跳的 808 承載 R&B／Gospel 延伸和弦，旋律常用閃亮 Bell、Pluck 與電鋼琴；夢幻是常見色彩，不是定義條件。",
+      "elements": [
+        "約 130–150 BPM、半拍體感",
+        "稀疏 Clap／Crash／Rimshot",
+        "前方彈跳的 808",
+        "maj7／m9／add9 電鋼琴和弦",
+        "Bell／Pluck 琶音與半唱半唸人聲"
+      ],
+      "priority": "先聽 808 是否主導律動，再看鼓的留白與 R&B 和弦",
+      "tags": [
+        "urban",
+        "groove",
+        "electronic",
+        "harmonic"
+      ],
+      "galaxy": {
+        "x": 0.57,
+        "y": 0.58,
+        "short": "Pluggnb",
+        "system": false
+      },
+      "updatedAt": "2026-12-18"
     }
   ],
   "relations": {
@@ -1744,6 +1772,22 @@
       {
         "from": "vocaloid",
         "to": "hyperpop"
+      },
+      {
+        "from": "hiphop-trap",
+        "to": "pluggnb"
+      },
+      {
+        "from": "rnb",
+        "to": "pluggnb"
+      },
+      {
+        "from": "neo-soul",
+        "to": "pluggnb"
+      },
+      {
+        "from": "kpop",
+        "to": "pluggnb"
       }
     ],
     "bridge": [
@@ -1954,6 +1998,10 @@
       {
         "from": "vocaloid",
         "to": "rock-metal"
+      },
+      {
+        "from": "house",
+        "to": "pluggnb"
       }
     ]
   },
@@ -2264,6 +2312,11 @@
         "id": "baile-funk",
         "name": "Brazilian Funk",
         "era": "electronic"
+      },
+      {
+        "id": "pluggnb",
+        "name": "Pluggnb",
+        "era": "current"
       }
     ],
     "edges": [
@@ -2715,6 +2768,16 @@
       {
         "from": "vocaloid",
         "to": "hyperpop",
+        "type": "influence"
+      },
+      {
+        "from": "trap",
+        "to": "pluggnb",
+        "type": "main"
+      },
+      {
+        "from": "rnb-soul",
+        "to": "pluggnb",
         "type": "influence"
       }
     ]
