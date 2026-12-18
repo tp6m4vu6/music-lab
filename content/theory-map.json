@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-16",
+  "source": "Notion 音樂理論地圖（2026-12-16 校正版）",
+  "note": "概念地圖與入口，不代表每個概念都已有完整教材或已掌握；舊 R1–R10／Day 進度不搬入。",
+  "categories": [
+    {
+      "id": "foundations",
+      "name": "① 基礎樂理",
+      "concepts": [
+        "音名、唱名、升降記號",
+        "音程（Interval）",
+        "大調／小調音階",
+        "調號與五度圈",
+        "三和弦與七和弦基礎",
+        "拍號、節奏、速度"
+      ]
+    },
+    {
+      "id": "harmony-pop",
+      "name": "② 和聲與流行音樂理論",
+      "concepts": [
+        "調內和弦與級數",
+        "功能和聲：Tonic／Predominant／Dominant",
+        "常見流行和弦進行",
+        "借用和弦（Modal Interchange）",
+        "Secondary Dominant",
+        "轉調與調性設計"
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "③ 進階樂理",
+      "concepts": [
+        "調式 Modes：主音、七種調式、特徵音",
+        "延伸和弦與和弦張力",
+        "和弦替代",
+        "Chromatic Harmony",
+        "Voice Leading",
+        "調性／無調性進階概念"
+      ]
+    },
+    {
+      "id": "counterpoint",
+      "name": "④ 對位法 Counterpoint",
+      "concepts": [
+        "聲部獨立性",
+        "Species Counterpoint",
+        "Contrary／Oblique／Similar Motion",
+        "不協和音的處理",
+        "Canon／Imitation／Fugue 基礎"
+      ]
+    },
+    {
+      "id": "melody-composition",
+      "name": "⑤ 旋律與作曲技法",
+      "concepts": [
+        "Motif 動機發展",
+        "Phrase 樂句與句法",
+        "Sequence 模進",
+        "Tension & Release",
+        "Melody–Harmony Relationship"
+      ]
+    },
+    {
+      "id": "arrangement-application",
+      "name": "⑥ 編曲與實際應用",
+      "concepts": [
+        "樂理如何對應 K-POP／J-POP／配樂",
+        "和弦與 Bass 的關係",
+        "聲部配置與音域",
+        "轉調、借用和弦與情緒效果",
+        "參考曲分析中的樂理案例"
+      ]
+    },
+    {
+      "id": "rhythm-form-vocal",
+      "name": "⑦ 節奏、形式與人聲",
+      "concepts": [
+        "Groove、切分、Swing／Shuffle 與拍點偏移",
+        "歌曲形式、段落功能與能量曲線",
+        "Pre-Chorus 抬升、Hook 與轉場",
+        "Topline、旋律節奏與人聲編排",
+        "Bassline 與 Kick／Snare 的關係",
+        "耳訓／Solfège：級數、音程、和弦色彩與節奏聽辨"
+      ]
+    }
+  ],
+  "circleOfFifths": {
+    "keys": [
+      {
+        "maj": "C",
+        "min": "A",
+        "sig": "無升降記號",
+        "badge": "0",
+        "M": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "A",
+          "B"
+        ],
+        "m": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G"
+        ]
+      },
+      {
+        "maj": "G",
+        "min": "E",
+        "sig": "F♯",
+        "badge": "1♯",
+        "M": [
+          "G",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F♯"
+        ],
+        "m": [
+          "E",
+          "F♯",
+          "G",
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "maj": "D",
+        "min": "B",
+        "sig": "F♯ · C♯",
+        "badge": "2♯",
+        "M": [
+          "D",
+          "E",
+          "F♯",
+          "G",
+          "A",
+          "B",
+          "C♯"
+        ],
+        "m": [
+          "B",
+          "C♯",
+          "D",
+          "E",
+          "F♯",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "maj": "A",
+        "min": "F♯",
+        "sig": "F♯ · C♯ · G♯",
+        "badge": "3♯",
+        "M": [
+          "A",
+          "B",
+          "C♯",
+          "D",
+          "E",
+          "F♯",
+          "G♯"
+        ],
+        "m": [
+          "F♯",
+          "G♯",
+          "A",
+          "B",
+          "C♯",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "maj": "E",
+        "min": "C♯",
+        "sig": "F♯ · C♯ · G♯ · D♯",
+        "badge": "4♯",
+        "M": [
+          "E",
+          "F♯",
+          "G♯",
+          "A",
+          "B",
+          "C♯",
+          "D♯"
+        ],
+        "m": [
+          "C♯",
+          "D♯",
+          "E",
+          "F♯",
+          "G♯",
+          "A",
+          "B"
+        ]
+      },
+      {
+        "maj": "B",
+        "min": "G♯",
+        "sig": "F♯ · C♯ · G♯ · D♯ · A♯",
+        "badge": "5♯",
+        "M": [
+          "B",
+          "C♯",
+          "D♯",
+          "E",
+          "F♯",
+          "G♯",
+          "A♯"
+        ],
+        "m": [
+          "G♯",
+          "A♯",
+          "B",
+          "C♯",
+          "D♯",
+          "E",
+          "F♯"
+        ]
+      },
+      {
+        "maj": "F♯",
+        "min": "D♯",
+        "sig": "F♯ · C♯ · G♯ · D♯ · A♯ · E♯",
+        "badge": "6♯",
+        "M": [
+          "F♯",
+          "G♯",
+          "A♯",
+          "B",
+          "C♯",
+          "D♯",
+          "E♯"
+        ],
+        "m": [
+          "D♯",
+          "E♯",
+          "F♯",
+          "G♯",
+          "A♯",
+          "B",
+          "C♯"
+        ]
+      },
+      {
+        "maj": "D♭",
+        "min": "B♭",
+        "sig": "B♭ · E♭ · A♭ · D♭ · G♭",
+        "badge": "5♭",
+        "M": [
+          "D♭",
+          "E♭",
+          "F",
+          "G♭",
+          "A♭",
+          "B♭",
+          "C"
+        ],
+        "m": [
+          "B♭",
+          "C",
+          "D♭",
+          "E♭",
+          "F",
+          "G♭",
+          "A♭"
+        ]
+      },
+      {
+        "maj": "A♭",
+        "min": "F",
+        "sig": "B♭ · E♭ · A♭ · D♭",
+        "badge": "4♭",
+        "M": [
+          "A♭",
+          "B♭",
+          "C",
+          "D♭",
+          "E♭",
+          "F",
+          "G"
+        ],
+        "m": [
+          "F",
+          "G",
+          "A♭",
+          "B♭",
+          "C",
+          "D♭",
+          "E♭"
+        ]
+      },
+      {
+        "maj": "E♭",
+        "min": "C",
+        "sig": "B♭ · E♭ · A♭",
+        "badge": "3♭",
+        "M": [
+          "E♭",
+          "F",
+          "G",
+          "A♭",
+          "B♭",
+          "C",
+          "D"
+        ],
+        "m": [
+          "C",
+          "D",
+          "E♭",
+          "F",
+          "G",
+          "A♭",
+          "B♭"
+        ]
+      },
+      {
+        "maj": "B♭",
+        "min": "G",
+        "sig": "B♭ · E♭",
+        "badge": "2♭",
+        "M": [
+          "B♭",
+          "C",
+          "D",
+          "E♭",
+          "F",
+          "G",
+          "A"
+        ],
+        "m": [
+          "G",
+          "A",
+          "B♭",
+          "C",
+          "D",
+          "E♭",
+          "F"
+        ]
+      },
+      {
+        "maj": "F",
+        "min": "D",
+        "sig": "B♭",
+        "badge": "1♭",
+        "M": [
+          "F",
+          "G",
+          "A",
+          "B♭",
+          "C",
+          "D",
+          "E"
+        ],
+        "m": [
+          "D",
+          "E",
+          "F",
+          "G",
+          "A",
+          "B♭",
+          "C"
+        ]
+      }
+    ],
+    "note": "關係大小調是同調號、不同主音；同主音大小調是同主音、不同調號。文字速查採常用拼寫，不完整處理所有等音異名。"
+  }
+}

@@ -1,0 +1,2722 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18",
+  "source": "Notion 曲風關係地圖（2026-12-16 校正版）",
+  "syncRule": "新學到且確認值得長期保存的曲風，先更新本檔，再同步 Notion 三個互動圖；Anison、Vocaloid 等系統節點須標明非單一聲響曲風。",
+  "genres": [
+    {
+      "id": "pop",
+      "name": "Pop",
+      "type": "全球主流核心",
+      "origin": "20 世紀中期英美大眾音樂體系，持續吸收 Rock、R&B、Dance 等語法。",
+      "style": "以記憶點、歌手與清楚段落為中心，聲響會隨時代改變。",
+      "elements": [
+        "主歌－預副歌－副歌",
+        "強 Hook",
+        "精簡和聲",
+        "人聲主導"
+      ],
+      "priority": "Hook 與清楚歌曲結構",
+      "tags": [
+        "pop",
+        "song",
+        "vocal"
+      ],
+      "galaxy": {
+        "x": 0.46,
+        "y": 0.35,
+        "short": "Pop",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "dance-pop",
+      "name": "Dance-pop",
+      "type": "全球主流／K-pop 常用",
+      "origin": "1970 年代末至 1980 年代，由 Disco、Post-disco、Synth-pop 與 Club Music 匯流。",
+      "style": "保留流行歌 Hook，同時讓節奏具有明確舞動推進。",
+      "elements": [
+        "穩定四拍或強重拍",
+        "Synth Bass",
+        "明亮 Hook",
+        "精準量化"
+      ],
+      "priority": "流行 Hook 與舞曲推進",
+      "tags": [
+        "pop",
+        "club",
+        "electronic"
+      ],
+      "galaxy": {
+        "x": 0.63,
+        "y": 0.49,
+        "short": "Dance-pop",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "rnb",
+      "name": "R&B",
+      "type": "全球主流核心",
+      "origin": "1940 年代美國黑人 Rhythm and Blues，後續發展為 Soul、Funk 與 Contemporary R&B。",
+      "style": "人聲表情、細緻 Groove、延伸和弦與低頻留白並重。",
+      "elements": [
+        "切分節奏",
+        "Melisma／和聲疊唱",
+        "7th／9th 和弦",
+        "Bass 或 808"
+      ],
+      "priority": "人聲細節與鬆弛 Groove",
+      "tags": [
+        "groove",
+        "vocal",
+        "urban",
+        "harmonic"
+      ],
+      "galaxy": {
+        "x": 0.43,
+        "y": 0.51,
+        "short": "R&B",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "soul-gospel",
+      "name": "Soul / Gospel",
+      "type": "經典根源",
+      "origin": "Gospel 源自美國黑人教會傳統；Soul 在 1950–60 年代把 Gospel 唱法帶入 R&B。",
+      "style": "情感直接、現場感強，常以呼應與逐步堆高能量推動歌曲。",
+      "elements": [
+        "Call and Response",
+        "強烈主唱",
+        "Organ／Choir",
+        "Live Rhythm Section"
+      ],
+      "priority": "情感人聲與群體呼應",
+      "tags": [
+        "roots",
+        "vocal",
+        "groove",
+        "harmonic"
+      ],
+      "galaxy": {
+        "x": 0.29,
+        "y": 0.57,
+        "short": "Soul / Gospel",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "hiphop-trap",
+      "name": "Hip-hop / Trap",
+      "type": "全球主流核心",
+      "origin": "Hip-hop 於 1970 年代紐約 Bronx 成形；Trap 於 1990 年代美國南方發展。",
+      "style": "以節奏、Flow、取樣與低頻為核心，允許大量留白與聲響拼貼。",
+      "elements": [
+        "Rap／Flow",
+        "Breakbeat 或 Trap 鼓",
+        "808",
+        "Sampling／Hi-hat Roll"
+      ],
+      "priority": "鼓、Flow、808 與留白",
+      "tags": [
+        "urban",
+        "groove",
+        "electronic"
+      ],
+      "galaxy": {
+        "x": 0.49,
+        "y": 0.64,
+        "short": "Hip-hop / Trap",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "funk-disco",
+      "name": "Funk / Disco",
+      "type": "經典舞曲根源",
+      "origin": "Funk 於 1960 年代美國黑人音樂形成；Disco 於 1970 年代夜店文化成熟。",
+      "style": "Funk 重樂器互鎖與切分；Disco 重四拍、華麗配器與持續舞感。",
+      "elements": [
+        "切分 Bass",
+        "節奏吉他",
+        "Four-on-the-floor",
+        "弦樂／銅管"
+      ],
+      "priority": "Bass、吉他與鼓的互鎖 Groove",
+      "tags": [
+        "roots",
+        "groove",
+        "club",
+        "band"
+      ],
+      "galaxy": {
+        "x": 0.34,
+        "y": 0.68,
+        "short": "Funk / Disco",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "jazz",
+      "name": "Jazz",
+      "type": "經典根源",
+      "origin": "20 世紀初美國 New Orleans，由黑人音樂、Blues、Ragtime 等傳統匯流。",
+      "style": "即興、Swing、樂手互動與豐富和聲是核心。",
+      "elements": [
+        "延伸和弦",
+        "Swing／Syncopation",
+        "Improvisation",
+        "Walking Bass／Brass"
+      ],
+      "priority": "和聲變化、即興與彈性拍點",
+      "tags": [
+        "roots",
+        "band",
+        "harmonic"
+      ],
+      "galaxy": {
+        "x": 0.27,
+        "y": 0.46,
+        "short": "Jazz",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "blues",
+      "name": "Blues",
+      "type": "經典根源",
+      "origin": "19 世紀末至 20 世紀初美國南方黑人社群，深刻影響 Jazz、R&B 與 Rock。",
+      "style": "用簡潔循環承載強烈個人表達與張力。",
+      "elements": [
+        "12-bar Blues",
+        "Blue Notes",
+        "Call and Response",
+        "Shuffle／表情性推弦"
+      ],
+      "priority": "藍調音階與呼應式敘事",
+      "tags": [
+        "roots",
+        "band",
+        "vocal"
+      ],
+      "galaxy": {
+        "x": 0.16,
+        "y": 0.55,
+        "short": "Blues",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "rock-metal",
+      "name": "Rock / Metal",
+      "type": "全球主流／經典核心",
+      "origin": "Rock & Roll 於 1950 年代由 Blues、R&B、Country 匯流；Metal 於 1960 年代末發展。",
+      "style": "以樂團推進、Riff、真鼓與大動態建立力量。",
+      "elements": [
+        "失真吉他",
+        "Power Chord／Riff",
+        "Live Drums",
+        "強段落對比"
+      ],
+      "priority": "Riff、真鼓與爆發動態",
+      "tags": [
+        "band",
+        "energy"
+      ],
+      "galaxy": {
+        "x": 0.27,
+        "y": 0.35,
+        "short": "Rock / Metal",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "alt-indie",
+      "name": "Alternative / Indie",
+      "type": "主流旁支／經典場景",
+      "origin": "1980 年代 Post-punk、College Rock 與獨立唱片場景，後成為廣泛美學分類。",
+      "style": "重視個性音色、非標準結構與較不修飾的表達。",
+      "elements": [
+        "特色吉他／Synth",
+        "Texture",
+        "不規則結構",
+        "Lo-fi 或實驗製作"
+      ],
+      "priority": "個性質地與非標準歌曲語法",
+      "tags": [
+        "band",
+        "texture",
+        "song"
+      ],
+      "galaxy": {
+        "x": 0.37,
+        "y": 0.27,
+        "short": "Alt / Indie",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "country-folk",
+      "name": "Country / Folk",
+      "type": "全球主流／傳統核心",
+      "origin": "Folk 源自各地口傳歌謠；現代 Country 於 1920 年代美國南方商業化。",
+      "style": "敘事、旋律與自然樂器優先，重視可唱性與生活感。",
+      "elements": [
+        "Acoustic Guitar",
+        "Fiddle／Banjo",
+        "故事性歌詞",
+        "簡潔和聲"
+      ],
+      "priority": "敘事、旋律與原聲樂器",
+      "tags": [
+        "acoustic",
+        "song",
+        "vocal"
+      ],
+      "galaxy": {
+        "x": 0.14,
+        "y": 0.31,
+        "short": "Country / Folk",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "ballad",
+      "name": "Ballad / Acoustic",
+      "type": "跨流派歌曲型態",
+      "origin": "源自歐洲敘事歌謠傳統，現代成為多種流行音樂共用的慢歌型態。",
+      "style": "旋律、歌詞與情緒呼吸優先，通常循序增加配器。",
+      "elements": [
+        "慢至中速",
+        "Piano／Acoustic Guitar",
+        "長音旋律",
+        "漸進式堆疊"
+      ],
+      "priority": "旋律敘事與漸進情緒",
+      "tags": [
+        "acoustic",
+        "song",
+        "vocal"
+      ],
+      "galaxy": {
+        "x": 0.25,
+        "y": 0.23,
+        "short": "Ballad",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "house",
+      "name": "House",
+      "type": "電子舞曲經典核心",
+      "origin": "1980 年代初美國 Chicago Club，承接 Disco、Soul 與電子鼓機文化。",
+      "style": "以四拍底鼓和循環 Groove 穩定推進，適合長時間舞池混音。",
+      "elements": [
+        "約 120–130 BPM",
+        "Four-on-the-floor",
+        "Bassline",
+        "Piano／Organ Stab"
+      ],
+      "priority": "四拍底鼓與循環 Groove",
+      "tags": [
+        "club",
+        "electronic",
+        "groove"
+      ],
+      "galaxy": {
+        "x": 0.69,
+        "y": 0.6,
+        "short": "House",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "techno",
+      "name": "Techno",
+      "type": "電子舞曲經典核心",
+      "origin": "1980 年代中期美國 Detroit，受 Electro、Funk 與歐洲電子音樂影響。",
+      "style": "機械、未來感、重複與音色演化優先，通常弱化傳統歌曲結構。",
+      "elements": [
+        "鼓機節奏",
+        "Repetition",
+        "Synthetic Texture",
+        "Minimal Harmony"
+      ],
+      "priority": "機械脈衝與音色演化",
+      "tags": [
+        "club",
+        "electronic",
+        "machine"
+      ],
+      "galaxy": {
+        "x": 0.84,
+        "y": 0.65,
+        "short": "Techno",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "trance",
+      "name": "Trance",
+      "type": "電子舞曲經典核心",
+      "origin": "1990 年代初德國與歐洲 Rave／Techno 場景。",
+      "style": "長線堆疊、催眠循環與巨大情緒釋放。",
+      "elements": [
+        "約 130–145 BPM",
+        "Arpeggio",
+        "Supersaw",
+        "長 Build／Breakdown"
+      ],
+      "priority": "長線堆疊與高揚釋放",
+      "tags": [
+        "club",
+        "electronic",
+        "atmospheric"
+      ],
+      "galaxy": {
+        "x": 0.86,
+        "y": 0.42,
+        "short": "Trance",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "ukg",
+      "name": "UK Garage / 2-step",
+      "type": "英國舞曲重要分支",
+      "origin": "1990 年代英國，由加速的 Garage House、R&B 與 Jungle 文化交會。",
+      "style": "跳動、Shuffle、留空底鼓，兼具 Club 推進與 R&B 柔軟感。",
+      "elements": [
+        "2-step Kick",
+        "Shuffle Hi-hat",
+        "Chopped Vocal",
+        "Sub Bass"
+      ],
+      "priority": "Shuffle 與缺拍式 2-step",
+      "tags": [
+        "club",
+        "electronic",
+        "groove",
+        "urban"
+      ],
+      "galaxy": {
+        "x": 0.76,
+        "y": 0.54,
+        "short": "UKG / 2-step",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "dnb",
+      "name": "Drum & Bass / Jungle",
+      "type": "英國舞曲經典核心",
+      "origin": "1990 年代初英國 Rave，由 Breakbeat Hardcore、Reggae／Dub 與 Hip-hop 取樣文化發展。",
+      "style": "高速碎拍配上深 Sub Bass，可同時猛烈或空靈。",
+      "elements": [
+        "約 160–180 BPM",
+        "Amen Break／Breakbeat",
+        "Sub Bass",
+        "倍速感"
+      ],
+      "priority": "高速 Breakbeat 與深低頻",
+      "tags": [
+        "club",
+        "electronic",
+        "energy",
+        "breaks"
+      ],
+      "galaxy": {
+        "x": 0.89,
+        "y": 0.75,
+        "short": "DnB / Jungle",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "dubstep",
+      "name": "Dubstep / Bass Music",
+      "type": "電子舞曲重要分支",
+      "origin": "1990 年代末至 2000 年代初英國 South London，由 UK Garage、Dub 與 Grime 演化。",
+      "style": "Half-time 空間、巨大 Sub Bass 與聲響設計主導。",
+      "elements": [
+        "約 140 BPM Half-time",
+        "Sub Bass",
+        "Wobble／Growl",
+        "Sparse Drums"
+      ],
+      "priority": "Half-time 空間與 Bass Sound Design",
+      "tags": [
+        "club",
+        "electronic",
+        "energy",
+        "bass"
+      ],
+      "galaxy": {
+        "x": 0.8,
+        "y": 0.8,
+        "short": "Dubstep",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "jersey",
+      "name": "Jersey Club",
+      "type": "當代流行常用節奏",
+      "origin": "2000 年代初美國 Newark，由 Baltimore Club、House 與 Hip-hop 場景發展。",
+      "style": "快速、彈跳、重複口號感，常作為副歌或 Dance Break 加速器。",
+      "elements": [
+        "約 130–150 BPM",
+        "Triplet Kick Pattern",
+        "Vocal Chop",
+        "Bed-squeak Sample"
+      ],
+      "priority": "快速踢鼓型態與 Vocal Chop",
+      "tags": [
+        "club",
+        "urban",
+        "energy"
+      ],
+      "galaxy": {
+        "x": 0.7,
+        "y": 0.7,
+        "short": "Jersey Club",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "hyperpop",
+      "name": "Hyperpop",
+      "type": "當代網路融合風格",
+      "origin": "2010 年代後期網路場景，承接 PC Music、Electropop、Trap 與實驗電子。",
+      "style": "把流行語法極端化，以數位失真、突變與誇張音色合理化混搭。",
+      "elements": [
+        "Pitch-shift Vocal",
+        "Clipping／Distortion",
+        "突然 Switch-up",
+        "高密度編輯"
+      ],
+      "priority": "極端音色與快速語法突變",
+      "tags": [
+        "pop",
+        "electronic",
+        "energy",
+        "texture"
+      ],
+      "galaxy": {
+        "x": 0.77,
+        "y": 0.31,
+        "short": "Hyperpop",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "ambient",
+      "name": "Ambient / Chillwave",
+      "type": "氛圍與質地核心",
+      "origin": "Ambient 於 1970 年代實驗電子成形；Chillwave 於 2000 年代末網路獨立場景流行。",
+      "style": "以空間、質地、朦朧記憶感取代強節奏敘事。",
+      "elements": [
+        "Pad／Drone",
+        "長 Reverb",
+        "Soft Transient",
+        "Tape／Lo-fi Texture"
+      ],
+      "priority": "空間、長尾與朦朧質地",
+      "tags": [
+        "atmospheric",
+        "electronic",
+        "texture"
+      ],
+      "galaxy": {
+        "x": 0.75,
+        "y": 0.16,
+        "short": "Ambient / Chillwave",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "classical",
+      "name": "Classical / Orchestral",
+      "type": "經典藝術音樂核心",
+      "origin": "涵蓋數百年西方藝術音樂傳統；Orchestral 指以管弦樂器家族為主要配器。",
+      "style": "重視動機發展、聲部、和聲與大尺度動態。",
+      "elements": [
+        "Strings／Winds／Brass",
+        "Motif Development",
+        "Counterpoint",
+        "Wide Dynamics"
+      ],
+      "priority": "動機、聲部與大尺度動態",
+      "tags": [
+        "acoustic",
+        "harmonic",
+        "cinematic"
+      ],
+      "galaxy": {
+        "x": 0.11,
+        "y": 0.14,
+        "short": "Classical",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "soundtrack",
+      "name": "Soundtrack / Cinematic",
+      "type": "影視遊戲功能型風格",
+      "origin": "20 世紀電影配樂承接古典、歌劇與劇場傳統，後吸收 Jazz、Rock、電子與 Sound Design。",
+      "style": "服務畫面、角色與敘事，曲風本身可高度混合。",
+      "elements": [
+        "Leitmotif",
+        "Orchestration",
+        "Sound Design",
+        "Picture-driven Structure"
+      ],
+      "priority": "畫面敘事、動機與情緒曲線",
+      "tags": [
+        "cinematic",
+        "atmospheric",
+        "harmonic"
+      ],
+      "galaxy": {
+        "x": 0.56,
+        "y": 0.13,
+        "short": "Soundtrack",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "reggae",
+      "name": "Reggae / Dancehall",
+      "type": "全球經典與主流根源",
+      "origin": "Reggae 於 1960 年代末 Jamaica 成形；Dancehall 於 1970–80 年代由 Riddim 與 Sound System 文化發展。",
+      "style": "低頻、反拍與循環 Riddim 主導；Dancehall 更數位、更直接。",
+      "elements": [
+        "Offbeat Skank",
+        "One-drop／Steppers",
+        "Heavy Bass",
+        "Riddim／Deejay Vocal"
+      ],
+      "priority": "反拍吉他、Riddim 與低頻",
+      "tags": [
+        "global",
+        "groove",
+        "band"
+      ],
+      "galaxy": {
+        "x": 0.23,
+        "y": 0.79,
+        "short": "Reggae",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "latin",
+      "name": "Latin / Reggaeton",
+      "type": "全球主流與成長核心",
+      "origin": "Latin 是多地區傘狀分類；Reggaeton 於 1990 年代 Puerto Rico／Panama，由 Dancehall、Hip-hop 與加勒比音樂匯流。",
+      "style": "以強辨識度節奏、打擊樂與旋律／Rap 交替推動。",
+      "elements": [
+        "Dembow",
+        "Syncopated Percussion",
+        "Sub Bass",
+        "Spanish Melodic／Rap Vocal"
+      ],
+      "priority": "Dembow 與拉丁打擊樂",
+      "tags": [
+        "global",
+        "club",
+        "groove",
+        "urban"
+      ],
+      "galaxy": {
+        "x": 0.53,
+        "y": 0.79,
+        "short": "Reggaeton",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "afrobeats",
+      "name": "Afrobeats",
+      "type": "全球主流成長核心",
+      "origin": "2000 年代 Nigeria、Ghana 等西非流行音樂體系；不同於 Fela Kuti 的 Afrobeat。",
+      "style": "鬆弛但多層的節奏、旋律型吉他／Synth 與流暢人聲。",
+      "elements": [
+        "Polyrhythmic Percussion",
+        "Shaker",
+        "Melodic Guitar／Synth",
+        "Laid-back Bounce"
+      ],
+      "priority": "多層打擊樂與鬆弛 Bounce",
+      "tags": [
+        "global",
+        "groove",
+        "pop",
+        "vocal"
+      ],
+      "galaxy": {
+        "x": 0.4,
+        "y": 0.8,
+        "short": "Afrobeats",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "amapiano",
+      "name": "Amapiano",
+      "type": "全球主流成長核心",
+      "origin": "2010 年代 South Africa Township 場景，由 House、Jazz、Soul 與本地舞曲發展。",
+      "style": "中速、寬鬆、深沉，Log Drum 既是 Bass 也是節奏 Hook。",
+      "elements": [
+        "約 110–115 BPM",
+        "Log Drum",
+        "Shaker",
+        "Jazz／Soul Chords"
+      ],
+      "priority": "Log Drum、空間與中速鬆拍",
+      "tags": [
+        "global",
+        "club",
+        "groove",
+        "atmospheric"
+      ],
+      "galaxy": {
+        "x": 0.58,
+        "y": 0.7,
+        "short": "Amapiano",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "baile-funk",
+      "name": "Brazilian Funk",
+      "type": "全球快速成長風格",
+      "origin": "1980–90 年代 Rio de Janeiro Baile 場景，由 Miami Bass 與 Favela 本地文化發展。",
+      "style": "高能量、鼓型辨識度強、重低頻與口號式人聲。",
+      "elements": [
+        "Tamborzão",
+        "Syncopated Percussion",
+        "Heavy Low End",
+        "Chant／MC Vocal"
+      ],
+      "priority": "Tamborzão、切分鼓與口號能量",
+      "tags": [
+        "global",
+        "club",
+        "energy",
+        "urban"
+      ],
+      "galaxy": {
+        "x": 0.68,
+        "y": 0.81,
+        "short": "Brazilian Funk",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "bossa",
+      "name": "Bossa Nova / Latin Jazz",
+      "type": "經典跨文化融合",
+      "origin": "Bossa Nova 於 1950 年代末 Brazil，由 Samba 與 Cool Jazz 匯流；Latin Jazz 更廣泛結合拉丁節奏與 Jazz。",
+      "style": "柔和切分、延伸和聲與貼近說話的唱法。",
+      "elements": [
+        "Clave／Samba-derived Pattern",
+        "7th／9th Chords",
+        "Nylon Guitar",
+        "Soft Vocal"
+      ],
+      "priority": "細緻切分與 Jazz 和聲",
+      "tags": [
+        "global",
+        "acoustic",
+        "groove",
+        "harmonic"
+      ],
+      "galaxy": {
+        "x": 0.29,
+        "y": 0.66,
+        "short": "Bossa Nova",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "kpop",
+      "name": "K-pop",
+      "type": "地域／產業型流行系統",
+      "origin": "1990 年代現代韓國流行音樂產業成形，吸收美國黑人音樂、歐美舞曲、日本偶像與本地歌謠傳統。",
+      "style": "曲風混合、表演導向、段落對比大，重視聲音設計與成員分工。",
+      "elements": [
+        "多曲風 Switch-up",
+        "Vocal／Rap／Dance Break",
+        "高密度製作",
+        "視覺與表演整合"
+      ],
+      "priority": "表演導向的多曲風段落設計",
+      "tags": [
+        "pop",
+        "club",
+        "urban",
+        "song"
+      ],
+      "galaxy": {
+        "x": 0.57,
+        "y": 0.39,
+        "short": "K-pop",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "city-pop",
+      "name": "City Pop",
+      "type": "日本流行／都會聲響",
+      "origin": "1970 年代末至 1980 年代日本都市流行音樂，融合 Soul、Funk、Disco、Jazz Fusion、AOR 與 Soft Rock。",
+      "style": "精緻編曲、都會感與流暢旋律並重，常有明亮鍵盤、切分 Bass 與延伸和弦。",
+      "elements": [
+        "Funk／Disco Groove",
+        "Rhodes／Synth",
+        "延伸和弦",
+        "都會敘事"
+      ],
+      "priority": "精緻 Groove 與都會和聲色彩",
+      "tags": [
+        "pop",
+        "groove",
+        "harmonic",
+        "band"
+      ],
+      "galaxy": {
+        "x": 0.43,
+        "y": 0.34,
+        "short": "City Pop",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "neo-soul",
+      "name": "Neo Soul",
+      "type": "當代 Soul 分支",
+      "origin": "1990 年代美國，由 Soul、R&B、Jazz、Funk 與 Hip-hop 製作語法匯流。",
+      "style": "有機樂器與取樣感並存，和聲細膩，節奏常帶 laid-back 偏移。",
+      "elements": [
+        "Rhodes／Wurlitzer",
+        "延伸和弦",
+        "Laid-back Drums",
+        "細緻人聲和聲"
+      ],
+      "priority": "鬆弛拍點、延伸和聲與人聲細節",
+      "tags": [
+        "groove",
+        "vocal",
+        "harmonic",
+        "urban"
+      ],
+      "galaxy": {
+        "x": 0.38,
+        "y": 0.5,
+        "short": "Neo Soul",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "acid-jazz",
+      "name": "Acid Jazz",
+      "type": "Club／Groove 融合",
+      "origin": "1980 年代末英國 Club 場景，融合 Jazz、Funk、Soul、Hip-hop 與 Dance Music。",
+      "style": "以可舞動 Groove 承載 Jazz 和聲與即興感，常見電鋼琴、銅管與取樣。",
+      "elements": [
+        "Funk Groove",
+        "Rhodes 7th／9th",
+        "Brass／Flute",
+        "Sampling"
+      ],
+      "priority": "Funk 律動與 Jazz 和聲的平衡",
+      "tags": [
+        "groove",
+        "club",
+        "harmonic",
+        "band"
+      ],
+      "galaxy": {
+        "x": 0.48,
+        "y": 0.62,
+        "short": "Acid Jazz",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "synth-pop",
+      "name": "Synth-pop",
+      "type": "電子流行核心",
+      "origin": "1970 年代末至 1980 年代，由 New Wave、Disco、Krautrock 與合成器技術發展。",
+      "style": "以合成器音色、電子鼓與流行 Hook 建立明亮或憂鬱的機械感。",
+      "elements": [
+        "Synth Lead／Pad",
+        "Drum Machine",
+        "Sequenced Bass",
+        "Pop Hook"
+      ],
+      "priority": "合成器音色與流行旋律",
+      "tags": [
+        "pop",
+        "electronic",
+        "song"
+      ],
+      "galaxy": {
+        "x": 0.66,
+        "y": 0.36,
+        "short": "Synth-pop",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "neoperreo",
+      "name": "Neoperreo",
+      "type": "實驗 Latin Club",
+      "origin": "2010 年代智利等地地下場景，由 Reggaeton／Dembow 與實驗電子、Trap、Club 音樂重組。",
+      "style": "保留可舞動的 Dembow 骨架，同時加入失真、破碎節奏、陰暗合成器與地下派對質感。",
+      "elements": [
+        "Dembow",
+        "Distorted Bass",
+        "Glitch／Noise",
+        "Dark Synth"
+      ],
+      "priority": "可舞動骨架與失序音色的張力",
+      "tags": [
+        "groove",
+        "club",
+        "electronic",
+        "urban"
+      ],
+      "galaxy": {
+        "x": 0.78,
+        "y": 0.78,
+        "short": "Neoperreo",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "future-bass",
+      "name": "Future Bass",
+      "type": "電子流行／Bass",
+      "origin": "2010 年代網路電子音樂場景，融合 Dubstep、Trap、Jersey Club、Chiptune 與流行旋律。",
+      "style": "以明亮和弦堆疊、Vocal Chop、側鏈呼吸感與情緒型 Drop 製造釋放。",
+      "elements": [
+        "Chord Stack",
+        "Vocal Chop",
+        "Sidechain",
+        "Bright Drop"
+      ],
+      "priority": "情緒抬升與 Drop 釋放",
+      "tags": [
+        "electronic",
+        "pop",
+        "club",
+        "song"
+      ],
+      "galaxy": {
+        "x": 0.74,
+        "y": 0.48,
+        "short": "Future Bass",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "drill",
+      "name": "Drill",
+      "type": "Hip-hop 分支",
+      "origin": "2010 年代芝加哥興起，經倫敦 UK Drill 發展出滑音 808 與更陰暗的製作語法。",
+      "style": "稀疏而有壓迫感，常見滑音 808、切分 Hi-hat、陰暗鋼琴或弦樂。",
+      "elements": [
+        "Sliding 808",
+        "Syncopated Hi-hat",
+        "Dark Piano／Strings",
+        "Sparse Drums"
+      ],
+      "priority": "808 滑音、鼓型空隙與壓迫感",
+      "tags": [
+        "urban",
+        "groove",
+        "electronic",
+        "vocal"
+      ],
+      "galaxy": {
+        "x": 0.62,
+        "y": 0.72,
+        "short": "Drill",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "mandopop",
+      "name": "Mandopop／華語流行",
+      "type": "地域／產業型流行系統",
+      "origin": "以華語市場與華語歌詞為核心的流行音樂系統，吸收 Ballad、R&B、Rock、Hip-hop 與電子流行等多種聲響。",
+      "style": "重視旋律與歌詞敘事；實際聲響依時代與製作人而異，不是單一鼓型或編曲公式。",
+      "elements": [
+        "旋律敘事",
+        "Ballad／R&B",
+        "Band／Electronic",
+        "華語咬字"
+      ],
+      "priority": "旋律、歌詞與華語咬字",
+      "tags": [
+        "pop",
+        "vocal",
+        "song"
+      ],
+      "galaxy": {
+        "x": 0.36,
+        "y": 0.24,
+        "short": "Mandopop",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "anison",
+      "name": "Anison／動漫歌曲",
+      "type": "媒體／用途系統（非單一曲風）",
+      "origin": "為動畫作品製作或與動畫文化連結的歌曲系統，橫跨 OP、ED、插入歌與角色歌。",
+      "style": "聲響可為 Rock、Dance、Ballad、Hip-hop 等任何曲風；共同點是服務作品世界觀、角色與畫面記憶點。",
+      "elements": [
+        "作品世界觀",
+        "OP／ED 功能",
+        "角色／場景",
+        "記憶點 Hook"
+      ],
+      "priority": "畫面、角色與段落記憶點",
+      "tags": [
+        "pop",
+        "song",
+        "vocal"
+      ],
+      "galaxy": {
+        "x": 0.48,
+        "y": 0.2,
+        "short": "Anison",
+        "system": true
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "vocaloid",
+      "name": "Vocaloid",
+      "type": "製作／文化系統（非單一曲風）",
+      "origin": "由歌聲合成技術、虛擬歌手、網路投稿與同人／創作者文化形成的製作生態。",
+      "style": "聲響可跨 Rock、Dance、Ballad、Jazz 與電子音樂；常見高密度旋律、快速歌詞與個人製作美學，但不是固定曲風公式。",
+      "elements": [
+        "歌聲合成",
+        "網路創作者文化",
+        "高密度旋律",
+        "DIY 製作"
+      ],
+      "priority": "合成歌聲、旋律密度與創作者美學",
+      "tags": [
+        "electronic",
+        "pop",
+        "song",
+        "vocal"
+      ],
+      "galaxy": {
+        "x": 0.68,
+        "y": 0.24,
+        "short": "Vocaloid",
+        "system": true
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "jpop",
+      "name": "J-pop",
+      "type": "地域／產業型流行系統",
+      "origin": "1980 年代末至 1990 年代日本媒體用語，承接 Kayōkyoku、City Pop、Rock、Electronic 與動漫遊戲文化。",
+      "style": "旋律密度高、和聲轉折多，能自然連接 Band、Electronic 與 Soundtrack。",
+      "elements": [
+        "強旋律線",
+        "較多和弦變化",
+        "Band／Synth Hybrid",
+        "動漫遊戲媒體連動"
+      ],
+      "priority": "旋律、和聲轉折與媒體敘事",
+      "tags": [
+        "pop",
+        "song",
+        "harmonic",
+        "band"
+      ],
+      "galaxy": {
+        "x": 0.48,
+        "y": 0.24,
+        "short": "J-pop",
+        "system": false
+      },
+      "updatedAt": "2026-12-16"
+    }
+  ],
+  "relations": {
+    "natural": [
+      {
+        "from": "pop",
+        "to": "dance-pop"
+      },
+      {
+        "from": "pop",
+        "to": "rnb"
+      },
+      {
+        "from": "pop",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "pop",
+        "to": "rock-metal"
+      },
+      {
+        "from": "pop",
+        "to": "alt-indie"
+      },
+      {
+        "from": "pop",
+        "to": "country-folk"
+      },
+      {
+        "from": "pop",
+        "to": "ballad"
+      },
+      {
+        "from": "pop",
+        "to": "house"
+      },
+      {
+        "from": "pop",
+        "to": "latin"
+      },
+      {
+        "from": "pop",
+        "to": "afrobeats"
+      },
+      {
+        "from": "pop",
+        "to": "kpop"
+      },
+      {
+        "from": "pop",
+        "to": "jpop"
+      },
+      {
+        "from": "dance-pop",
+        "to": "rnb"
+      },
+      {
+        "from": "dance-pop",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "dance-pop",
+        "to": "funk-disco"
+      },
+      {
+        "from": "dance-pop",
+        "to": "house"
+      },
+      {
+        "from": "dance-pop",
+        "to": "ukg"
+      },
+      {
+        "from": "dance-pop",
+        "to": "jersey"
+      },
+      {
+        "from": "dance-pop",
+        "to": "hyperpop"
+      },
+      {
+        "from": "dance-pop",
+        "to": "latin"
+      },
+      {
+        "from": "dance-pop",
+        "to": "afrobeats"
+      },
+      {
+        "from": "dance-pop",
+        "to": "amapiano"
+      },
+      {
+        "from": "dance-pop",
+        "to": "baile-funk"
+      },
+      {
+        "from": "dance-pop",
+        "to": "kpop"
+      },
+      {
+        "from": "dance-pop",
+        "to": "jpop"
+      },
+      {
+        "from": "rnb",
+        "to": "soul-gospel"
+      },
+      {
+        "from": "rnb",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "rnb",
+        "to": "funk-disco"
+      },
+      {
+        "from": "rnb",
+        "to": "jazz"
+      },
+      {
+        "from": "rnb",
+        "to": "blues"
+      },
+      {
+        "from": "rnb",
+        "to": "ukg"
+      },
+      {
+        "from": "rnb",
+        "to": "jersey"
+      },
+      {
+        "from": "rnb",
+        "to": "ambient"
+      },
+      {
+        "from": "rnb",
+        "to": "afrobeats"
+      },
+      {
+        "from": "rnb",
+        "to": "amapiano"
+      },
+      {
+        "from": "rnb",
+        "to": "bossa"
+      },
+      {
+        "from": "rnb",
+        "to": "ballad"
+      },
+      {
+        "from": "rnb",
+        "to": "kpop"
+      },
+      {
+        "from": "soul-gospel",
+        "to": "funk-disco"
+      },
+      {
+        "from": "soul-gospel",
+        "to": "jazz"
+      },
+      {
+        "from": "soul-gospel",
+        "to": "blues"
+      },
+      {
+        "from": "soul-gospel",
+        "to": "house"
+      },
+      {
+        "from": "soul-gospel",
+        "to": "ballad"
+      },
+      {
+        "from": "hiphop-trap",
+        "to": "funk-disco"
+      },
+      {
+        "from": "hiphop-trap",
+        "to": "jazz"
+      },
+      {
+        "from": "hiphop-trap",
+        "to": "jersey"
+      },
+      {
+        "from": "hiphop-trap",
+        "to": "hyperpop"
+      },
+      {
+        "from": "hiphop-trap",
+        "to": "latin"
+      },
+      {
+        "from": "hiphop-trap",
+        "to": "baile-funk"
+      },
+      {
+        "from": "hiphop-trap",
+        "to": "kpop"
+      },
+      {
+        "from": "funk-disco",
+        "to": "jazz"
+      },
+      {
+        "from": "funk-disco",
+        "to": "blues"
+      },
+      {
+        "from": "funk-disco",
+        "to": "house"
+      },
+      {
+        "from": "funk-disco",
+        "to": "afrobeats"
+      },
+      {
+        "from": "jazz",
+        "to": "blues"
+      },
+      {
+        "from": "jazz",
+        "to": "bossa"
+      },
+      {
+        "from": "jazz",
+        "to": "classical"
+      },
+      {
+        "from": "jazz",
+        "to": "soundtrack"
+      },
+      {
+        "from": "jazz",
+        "to": "amapiano"
+      },
+      {
+        "from": "jazz",
+        "to": "jpop"
+      },
+      {
+        "from": "blues",
+        "to": "rock-metal"
+      },
+      {
+        "from": "blues",
+        "to": "country-folk"
+      },
+      {
+        "from": "rock-metal",
+        "to": "alt-indie"
+      },
+      {
+        "from": "rock-metal",
+        "to": "country-folk"
+      },
+      {
+        "from": "rock-metal",
+        "to": "soundtrack"
+      },
+      {
+        "from": "rock-metal",
+        "to": "hyperpop"
+      },
+      {
+        "from": "rock-metal",
+        "to": "jpop"
+      },
+      {
+        "from": "alt-indie",
+        "to": "country-folk"
+      },
+      {
+        "from": "alt-indie",
+        "to": "ballad"
+      },
+      {
+        "from": "alt-indie",
+        "to": "ambient"
+      },
+      {
+        "from": "alt-indie",
+        "to": "jpop"
+      },
+      {
+        "from": "country-folk",
+        "to": "ballad"
+      },
+      {
+        "from": "country-folk",
+        "to": "bossa"
+      },
+      {
+        "from": "house",
+        "to": "techno"
+      },
+      {
+        "from": "house",
+        "to": "trance"
+      },
+      {
+        "from": "house",
+        "to": "ukg"
+      },
+      {
+        "from": "house",
+        "to": "amapiano"
+      },
+      {
+        "from": "house",
+        "to": "ambient"
+      },
+      {
+        "from": "techno",
+        "to": "trance"
+      },
+      {
+        "from": "techno",
+        "to": "ambient"
+      },
+      {
+        "from": "techno",
+        "to": "dubstep"
+      },
+      {
+        "from": "trance",
+        "to": "ambient"
+      },
+      {
+        "from": "trance",
+        "to": "dnb"
+      },
+      {
+        "from": "trance",
+        "to": "hyperpop"
+      },
+      {
+        "from": "ukg",
+        "to": "dnb"
+      },
+      {
+        "from": "ukg",
+        "to": "dubstep"
+      },
+      {
+        "from": "ukg",
+        "to": "jersey"
+      },
+      {
+        "from": "dnb",
+        "to": "dubstep"
+      },
+      {
+        "from": "dnb",
+        "to": "hyperpop"
+      },
+      {
+        "from": "dnb",
+        "to": "ambient"
+      },
+      {
+        "from": "dubstep",
+        "to": "hyperpop"
+      },
+      {
+        "from": "dubstep",
+        "to": "soundtrack"
+      },
+      {
+        "from": "jersey",
+        "to": "hyperpop"
+      },
+      {
+        "from": "jersey",
+        "to": "baile-funk"
+      },
+      {
+        "from": "jersey",
+        "to": "kpop"
+      },
+      {
+        "from": "ambient",
+        "to": "classical"
+      },
+      {
+        "from": "ambient",
+        "to": "soundtrack"
+      },
+      {
+        "from": "classical",
+        "to": "soundtrack"
+      },
+      {
+        "from": "classical",
+        "to": "jpop"
+      },
+      {
+        "from": "reggae",
+        "to": "latin"
+      },
+      {
+        "from": "reggae",
+        "to": "afrobeats"
+      },
+      {
+        "from": "reggae",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "latin",
+        "to": "afrobeats"
+      },
+      {
+        "from": "latin",
+        "to": "baile-funk"
+      },
+      {
+        "from": "latin",
+        "to": "bossa"
+      },
+      {
+        "from": "latin",
+        "to": "kpop"
+      },
+      {
+        "from": "afrobeats",
+        "to": "amapiano"
+      },
+      {
+        "from": "afrobeats",
+        "to": "baile-funk"
+      },
+      {
+        "from": "afrobeats",
+        "to": "kpop"
+      },
+      {
+        "from": "amapiano",
+        "to": "bossa"
+      },
+      {
+        "from": "amapiano",
+        "to": "kpop"
+      },
+      {
+        "from": "baile-funk",
+        "to": "hyperpop"
+      },
+      {
+        "from": "baile-funk",
+        "to": "kpop"
+      },
+      {
+        "from": "ballad",
+        "to": "classical"
+      },
+      {
+        "from": "ballad",
+        "to": "soundtrack"
+      },
+      {
+        "from": "ballad",
+        "to": "jpop"
+      },
+      {
+        "from": "soundtrack",
+        "to": "jpop"
+      },
+      {
+        "from": "soundtrack",
+        "to": "kpop"
+      },
+      {
+        "from": "kpop",
+        "to": "jpop"
+      },
+      {
+        "from": "city-pop",
+        "to": "jpop"
+      },
+      {
+        "from": "city-pop",
+        "to": "funk-disco"
+      },
+      {
+        "from": "city-pop",
+        "to": "jazz"
+      },
+      {
+        "from": "city-pop",
+        "to": "bossa"
+      },
+      {
+        "from": "city-pop",
+        "to": "rnb"
+      },
+      {
+        "from": "neo-soul",
+        "to": "rnb"
+      },
+      {
+        "from": "neo-soul",
+        "to": "soul-gospel"
+      },
+      {
+        "from": "neo-soul",
+        "to": "jazz"
+      },
+      {
+        "from": "neo-soul",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "neo-soul",
+        "to": "acid-jazz"
+      },
+      {
+        "from": "acid-jazz",
+        "to": "funk-disco"
+      },
+      {
+        "from": "acid-jazz",
+        "to": "jazz"
+      },
+      {
+        "from": "acid-jazz",
+        "to": "house"
+      },
+      {
+        "from": "acid-jazz",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "synth-pop",
+        "to": "pop"
+      },
+      {
+        "from": "synth-pop",
+        "to": "dance-pop"
+      },
+      {
+        "from": "synth-pop",
+        "to": "alt-indie"
+      },
+      {
+        "from": "synth-pop",
+        "to": "hyperpop"
+      },
+      {
+        "from": "synth-pop",
+        "to": "kpop"
+      },
+      {
+        "from": "synth-pop",
+        "to": "jpop"
+      },
+      {
+        "from": "neoperreo",
+        "to": "latin"
+      },
+      {
+        "from": "neoperreo",
+        "to": "hyperpop"
+      },
+      {
+        "from": "neoperreo",
+        "to": "jersey"
+      },
+      {
+        "from": "neoperreo",
+        "to": "baile-funk"
+      },
+      {
+        "from": "neoperreo",
+        "to": "kpop"
+      },
+      {
+        "from": "neoperreo",
+        "to": "jpop"
+      },
+      {
+        "from": "future-bass",
+        "to": "dance-pop"
+      },
+      {
+        "from": "future-bass",
+        "to": "hyperpop"
+      },
+      {
+        "from": "future-bass",
+        "to": "kpop"
+      },
+      {
+        "from": "future-bass",
+        "to": "jpop"
+      },
+      {
+        "from": "future-bass",
+        "to": "pop"
+      },
+      {
+        "from": "drill",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "drill",
+        "to": "kpop"
+      },
+      {
+        "from": "drill",
+        "to": "ukg"
+      },
+      {
+        "from": "mandopop",
+        "to": "pop"
+      },
+      {
+        "from": "mandopop",
+        "to": "ballad"
+      },
+      {
+        "from": "mandopop",
+        "to": "rnb"
+      },
+      {
+        "from": "mandopop",
+        "to": "kpop"
+      },
+      {
+        "from": "mandopop",
+        "to": "jpop"
+      },
+      {
+        "from": "anison",
+        "to": "jpop"
+      },
+      {
+        "from": "anison",
+        "to": "soundtrack"
+      },
+      {
+        "from": "anison",
+        "to": "vocaloid"
+      },
+      {
+        "from": "vocaloid",
+        "to": "jpop"
+      },
+      {
+        "from": "vocaloid",
+        "to": "hyperpop"
+      }
+    ],
+    "bridge": [
+      {
+        "from": "classical",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "classical",
+        "to": "rock-metal"
+      },
+      {
+        "from": "classical",
+        "to": "dance-pop"
+      },
+      {
+        "from": "classical",
+        "to": "rnb"
+      },
+      {
+        "from": "soundtrack",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "soundtrack",
+        "to": "dance-pop"
+      },
+      {
+        "from": "soundtrack",
+        "to": "dnb"
+      },
+      {
+        "from": "soundtrack",
+        "to": "techno"
+      },
+      {
+        "from": "soundtrack",
+        "to": "trance"
+      },
+      {
+        "from": "rock-metal",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "rock-metal",
+        "to": "dnb"
+      },
+      {
+        "from": "rock-metal",
+        "to": "dubstep"
+      },
+      {
+        "from": "rock-metal",
+        "to": "dance-pop"
+      },
+      {
+        "from": "jazz",
+        "to": "house"
+      },
+      {
+        "from": "jazz",
+        "to": "dnb"
+      },
+      {
+        "from": "jazz",
+        "to": "dance-pop"
+      },
+      {
+        "from": "ballad",
+        "to": "house"
+      },
+      {
+        "from": "ballad",
+        "to": "hyperpop"
+      },
+      {
+        "from": "ballad",
+        "to": "kpop"
+      },
+      {
+        "from": "reggae",
+        "to": "dnb"
+      },
+      {
+        "from": "reggae",
+        "to": "dubstep"
+      },
+      {
+        "from": "reggae",
+        "to": "dance-pop"
+      },
+      {
+        "from": "bossa",
+        "to": "dance-pop"
+      },
+      {
+        "from": "bossa",
+        "to": "house"
+      },
+      {
+        "from": "bossa",
+        "to": "jpop"
+      },
+      {
+        "from": "country-folk",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "country-folk",
+        "to": "dance-pop"
+      },
+      {
+        "from": "soul-gospel",
+        "to": "techno"
+      },
+      {
+        "from": "soul-gospel",
+        "to": "trance"
+      },
+      {
+        "from": "ambient",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "ambient",
+        "to": "baile-funk"
+      },
+      {
+        "from": "amapiano",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "techno",
+        "to": "kpop"
+      },
+      {
+        "from": "trance",
+        "to": "kpop"
+      },
+      {
+        "from": "dnb",
+        "to": "kpop"
+      },
+      {
+        "from": "dubstep",
+        "to": "kpop"
+      },
+      {
+        "from": "city-pop",
+        "to": "house"
+      },
+      {
+        "from": "neo-soul",
+        "to": "house"
+      },
+      {
+        "from": "acid-jazz",
+        "to": "dnb"
+      },
+      {
+        "from": "synth-pop",
+        "to": "techno"
+      },
+      {
+        "from": "neoperreo",
+        "to": "dnb"
+      },
+      {
+        "from": "neoperreo",
+        "to": "dubstep"
+      },
+      {
+        "from": "future-bass",
+        "to": "dubstep"
+      },
+      {
+        "from": "future-bass",
+        "to": "jersey"
+      },
+      {
+        "from": "drill",
+        "to": "jersey"
+      },
+      {
+        "from": "drill",
+        "to": "afrobeats"
+      },
+      {
+        "from": "mandopop",
+        "to": "hiphop-trap"
+      },
+      {
+        "from": "mandopop",
+        "to": "future-bass"
+      },
+      {
+        "from": "anison",
+        "to": "future-bass"
+      },
+      {
+        "from": "anison",
+        "to": "neoperreo"
+      },
+      {
+        "from": "vocaloid",
+        "to": "future-bass"
+      },
+      {
+        "from": "vocaloid",
+        "to": "rock-metal"
+      }
+    ]
+  },
+  "galaxy": {
+    "axes": {
+      "x": [
+        "原聲／樂團",
+        "電子／合成"
+      ],
+      "y": [
+        "旋律／敘事／和聲",
+        "節奏／Groove／Club"
+      ]
+    },
+    "families": [
+      {
+        "name": "Pop／歌曲／樂團",
+        "x": 0.36,
+        "y": 0.31,
+        "rx": 0.29,
+        "ry": 0.22,
+        "color": "var(--viz-series-2)"
+      },
+      {
+        "name": "根源／Groove",
+        "x": 0.28,
+        "y": 0.59,
+        "rx": 0.25,
+        "ry": 0.28,
+        "color": "var(--viz-series-1)"
+      },
+      {
+        "name": "Club／電子",
+        "x": 0.77,
+        "y": 0.61,
+        "rx": 0.25,
+        "ry": 0.33,
+        "color": "var(--viz-series-3)"
+      },
+      {
+        "name": "全球節奏",
+        "x": 0.47,
+        "y": 0.76,
+        "rx": 0.32,
+        "ry": 0.17,
+        "color": "var(--viz-series-4)"
+      },
+      {
+        "name": "氛圍／古典／配樂",
+        "x": 0.59,
+        "y": 0.19,
+        "rx": 0.3,
+        "ry": 0.18,
+        "color": "var(--viz-series-5)"
+      }
+    ]
+  },
+  "evolution": {
+    "eras": [
+      {
+        "id": "roots",
+        "name": "根源",
+        "range": "1950 前"
+      },
+      {
+        "id": "mid",
+        "name": "現代大眾音樂成形",
+        "range": "1950–1970"
+      },
+      {
+        "id": "electronic",
+        "name": "樂團、Club 與電子分化",
+        "range": "1970–1990"
+      },
+      {
+        "id": "digital",
+        "name": "數位化與全球融合",
+        "range": "1990–2010"
+      },
+      {
+        "id": "current",
+        "name": "當代混合場景",
+        "range": "2010–現在"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "classical",
+        "name": "Classical",
+        "era": "roots"
+      },
+      {
+        "id": "folk",
+        "name": "Folk",
+        "era": "roots"
+      },
+      {
+        "id": "blues",
+        "name": "Blues",
+        "era": "roots"
+      },
+      {
+        "id": "gospel",
+        "name": "Gospel",
+        "era": "roots"
+      },
+      {
+        "id": "jazz",
+        "name": "Jazz",
+        "era": "roots"
+      },
+      {
+        "id": "afro-caribbean",
+        "name": "Afro-Caribbean",
+        "era": "roots"
+      },
+      {
+        "id": "samba",
+        "name": "Samba",
+        "era": "roots"
+      },
+      {
+        "id": "country",
+        "name": "Country",
+        "era": "mid"
+      },
+      {
+        "id": "rnb-soul",
+        "name": "R&B / Soul",
+        "era": "mid"
+      },
+      {
+        "id": "rock",
+        "name": "Rock",
+        "era": "mid"
+      },
+      {
+        "id": "funk",
+        "name": "Funk",
+        "era": "mid"
+      },
+      {
+        "id": "reggae",
+        "name": "Reggae",
+        "era": "mid"
+      },
+      {
+        "id": "bossa",
+        "name": "Bossa Nova",
+        "era": "mid"
+      },
+      {
+        "id": "city-pop",
+        "name": "City Pop",
+        "era": "electronic"
+      },
+      {
+        "id": "disco",
+        "name": "Disco",
+        "era": "electronic"
+      },
+      {
+        "id": "hiphop",
+        "name": "Hip-hop",
+        "era": "electronic"
+      },
+      {
+        "id": "metal-alt",
+        "name": "Metal / Alternative",
+        "era": "electronic"
+      },
+      {
+        "id": "synthpop",
+        "name": "Synth-pop",
+        "era": "electronic"
+      },
+      {
+        "id": "house",
+        "name": "House",
+        "era": "electronic"
+      },
+      {
+        "id": "techno",
+        "name": "Techno",
+        "era": "electronic"
+      },
+      {
+        "id": "ambient",
+        "name": "Ambient",
+        "era": "electronic"
+      },
+      {
+        "id": "soundtrack",
+        "name": "Modern Soundtrack",
+        "era": "electronic"
+      },
+      {
+        "id": "acid-jazz",
+        "name": "Acid Jazz",
+        "era": "electronic"
+      },
+      {
+        "id": "kpop",
+        "name": "K-pop",
+        "era": "digital"
+      },
+      {
+        "id": "jpop",
+        "name": "J-pop",
+        "era": "electronic"
+      },
+      {
+        "id": "mandopop",
+        "name": "Mandopop",
+        "era": "electronic"
+      },
+      {
+        "id": "anison",
+        "name": "Anison（系統）",
+        "era": "electronic"
+      },
+      {
+        "id": "trap",
+        "name": "Trap",
+        "era": "digital"
+      },
+      {
+        "id": "ukg",
+        "name": "UK Garage",
+        "era": "digital"
+      },
+      {
+        "id": "dnb",
+        "name": "DnB / Jungle",
+        "era": "digital"
+      },
+      {
+        "id": "trance",
+        "name": "Trance",
+        "era": "electronic"
+      },
+      {
+        "id": "dubstep",
+        "name": "Dubstep",
+        "era": "digital"
+      },
+      {
+        "id": "reggaeton",
+        "name": "Reggaeton",
+        "era": "digital"
+      },
+      {
+        "id": "afrobeats",
+        "name": "Afrobeats",
+        "era": "digital"
+      },
+      {
+        "id": "dance-pop",
+        "name": "Dance-pop",
+        "era": "electronic"
+      },
+      {
+        "id": "neo-soul",
+        "name": "Neo Soul",
+        "era": "digital"
+      },
+      {
+        "id": "kwaito",
+        "name": "Kwaito",
+        "era": "digital"
+      },
+      {
+        "id": "vocaloid",
+        "name": "Vocaloid（系統）",
+        "era": "digital"
+      },
+      {
+        "id": "drill",
+        "name": "Drill",
+        "era": "digital"
+      },
+      {
+        "id": "jersey",
+        "name": "Jersey Club",
+        "era": "digital"
+      },
+      {
+        "id": "hyperpop",
+        "name": "Hyperpop",
+        "era": "current"
+      },
+      {
+        "id": "amapiano",
+        "name": "Amapiano",
+        "era": "current"
+      },
+      {
+        "id": "neoperreo",
+        "name": "Neoperreo",
+        "era": "current"
+      },
+      {
+        "id": "future-bass",
+        "name": "Future Bass",
+        "era": "current"
+      },
+      {
+        "id": "baile-funk",
+        "name": "Brazilian Funk",
+        "era": "electronic"
+      }
+    ],
+    "edges": [
+      {
+        "from": "folk",
+        "to": "country",
+        "type": "main"
+      },
+      {
+        "from": "blues",
+        "to": "jazz",
+        "type": "main"
+      },
+      {
+        "from": "blues",
+        "to": "rnb-soul",
+        "type": "main"
+      },
+      {
+        "from": "blues",
+        "to": "rock",
+        "type": "main"
+      },
+      {
+        "from": "gospel",
+        "to": "rnb-soul",
+        "type": "main"
+      },
+      {
+        "from": "jazz",
+        "to": "rnb-soul",
+        "type": "influence"
+      },
+      {
+        "from": "jazz",
+        "to": "funk",
+        "type": "influence"
+      },
+      {
+        "from": "samba",
+        "to": "bossa",
+        "type": "main"
+      },
+      {
+        "from": "jazz",
+        "to": "bossa",
+        "type": "influence"
+      },
+      {
+        "from": "jazz",
+        "to": "soundtrack",
+        "type": "influence"
+      },
+      {
+        "from": "classical",
+        "to": "soundtrack",
+        "type": "main"
+      },
+      {
+        "from": "afro-caribbean",
+        "to": "reggae",
+        "type": "main"
+      },
+      {
+        "from": "afro-caribbean",
+        "to": "bossa",
+        "type": "influence"
+      },
+      {
+        "from": "afro-caribbean",
+        "to": "reggaeton",
+        "type": "influence"
+      },
+      {
+        "from": "rnb-soul",
+        "to": "funk",
+        "type": "main"
+      },
+      {
+        "from": "rnb-soul",
+        "to": "hiphop",
+        "type": "influence"
+      },
+      {
+        "from": "rnb-soul",
+        "to": "house",
+        "type": "influence"
+      },
+      {
+        "from": "rnb-soul",
+        "to": "dance-pop",
+        "type": "influence"
+      },
+      {
+        "from": "rock",
+        "to": "metal-alt",
+        "type": "main"
+      },
+      {
+        "from": "rock",
+        "to": "jpop",
+        "type": "influence"
+      },
+      {
+        "from": "funk",
+        "to": "disco",
+        "type": "main"
+      },
+      {
+        "from": "funk",
+        "to": "hiphop",
+        "type": "influence"
+      },
+      {
+        "from": "funk",
+        "to": "afrobeats",
+        "type": "influence"
+      },
+      {
+        "from": "reggae",
+        "to": "dnb",
+        "type": "influence"
+      },
+      {
+        "from": "reggae",
+        "to": "dubstep",
+        "type": "influence"
+      },
+      {
+        "from": "reggae",
+        "to": "reggaeton",
+        "type": "main"
+      },
+      {
+        "from": "disco",
+        "to": "house",
+        "type": "main"
+      },
+      {
+        "from": "disco",
+        "to": "dance-pop",
+        "type": "main"
+      },
+      {
+        "from": "hiphop",
+        "to": "trap",
+        "type": "main"
+      },
+      {
+        "from": "hiphop",
+        "to": "jersey",
+        "type": "main"
+      },
+      {
+        "from": "hiphop",
+        "to": "baile-funk",
+        "type": "influence"
+      },
+      {
+        "from": "hiphop",
+        "to": "kpop",
+        "type": "influence"
+      },
+      {
+        "from": "synthpop",
+        "to": "dance-pop",
+        "type": "main"
+      },
+      {
+        "from": "synthpop",
+        "to": "kpop",
+        "type": "influence"
+      },
+      {
+        "from": "synthpop",
+        "to": "jpop",
+        "type": "influence"
+      },
+      {
+        "from": "synthpop",
+        "to": "hyperpop",
+        "type": "influence"
+      },
+      {
+        "from": "house",
+        "to": "ukg",
+        "type": "main"
+      },
+      {
+        "from": "house",
+        "to": "trance",
+        "type": "influence"
+      },
+      {
+        "from": "house",
+        "to": "amapiano",
+        "type": "main"
+      },
+      {
+        "from": "house",
+        "to": "dance-pop",
+        "type": "main"
+      },
+      {
+        "from": "techno",
+        "to": "trance",
+        "type": "main"
+      },
+      {
+        "from": "techno",
+        "to": "hyperpop",
+        "type": "influence"
+      },
+      {
+        "from": "ambient",
+        "to": "soundtrack",
+        "type": "main"
+      },
+      {
+        "from": "ambient",
+        "to": "hyperpop",
+        "type": "influence"
+      },
+      {
+        "from": "soundtrack",
+        "to": "jpop",
+        "type": "influence"
+      },
+      {
+        "from": "trap",
+        "to": "hyperpop",
+        "type": "influence"
+      },
+      {
+        "from": "trap",
+        "to": "kpop",
+        "type": "influence"
+      },
+      {
+        "from": "dnb",
+        "to": "ukg",
+        "type": "influence"
+      },
+      {
+        "from": "ukg",
+        "to": "dubstep",
+        "type": "main"
+      },
+      {
+        "from": "ukg",
+        "to": "jersey",
+        "type": "influence"
+      },
+      {
+        "from": "dnb",
+        "to": "hyperpop",
+        "type": "influence"
+      },
+      {
+        "from": "reggaeton",
+        "to": "kpop",
+        "type": "influence"
+      },
+      {
+        "from": "afrobeats",
+        "to": "amapiano",
+        "type": "influence"
+      },
+      {
+        "from": "kwaito",
+        "to": "amapiano",
+        "type": "main"
+      },
+      {
+        "from": "jazz",
+        "to": "amapiano",
+        "type": "influence"
+      },
+      {
+        "from": "dance-pop",
+        "to": "kpop",
+        "type": "influence"
+      },
+      {
+        "from": "dance-pop",
+        "to": "jpop",
+        "type": "influence"
+      },
+      {
+        "from": "dance-pop",
+        "to": "hyperpop",
+        "type": "influence"
+      },
+      {
+        "from": "kpop",
+        "to": "hyperpop",
+        "type": "influence"
+      },
+      {
+        "from": "funk",
+        "to": "city-pop",
+        "type": "influence"
+      },
+      {
+        "from": "jazz",
+        "to": "city-pop",
+        "type": "influence"
+      },
+      {
+        "from": "disco",
+        "to": "city-pop",
+        "type": "influence"
+      },
+      {
+        "from": "city-pop",
+        "to": "jpop",
+        "type": "influence"
+      },
+      {
+        "from": "rnb-soul",
+        "to": "neo-soul",
+        "type": "main"
+      },
+      {
+        "from": "jazz",
+        "to": "neo-soul",
+        "type": "influence"
+      },
+      {
+        "from": "hiphop",
+        "to": "neo-soul",
+        "type": "influence"
+      },
+      {
+        "from": "jazz",
+        "to": "acid-jazz",
+        "type": "main"
+      },
+      {
+        "from": "funk",
+        "to": "acid-jazz",
+        "type": "main"
+      },
+      {
+        "from": "hiphop",
+        "to": "acid-jazz",
+        "type": "influence"
+      },
+      {
+        "from": "disco",
+        "to": "synthpop",
+        "type": "influence"
+      },
+      {
+        "from": "rock",
+        "to": "synthpop",
+        "type": "influence"
+      },
+      {
+        "from": "classical",
+        "to": "ambient",
+        "type": "influence"
+      },
+      {
+        "from": "jazz",
+        "to": "ambient",
+        "type": "influence"
+      },
+      {
+        "from": "country",
+        "to": "dance-pop",
+        "type": "influence"
+      },
+      {
+        "from": "metal-alt",
+        "to": "hyperpop",
+        "type": "influence"
+      },
+      {
+        "from": "reggaeton",
+        "to": "neoperreo",
+        "type": "main"
+      },
+      {
+        "from": "trap",
+        "to": "neoperreo",
+        "type": "influence"
+      },
+      {
+        "from": "hyperpop",
+        "to": "neoperreo",
+        "type": "influence"
+      },
+      {
+        "from": "dubstep",
+        "to": "future-bass",
+        "type": "influence"
+      },
+      {
+        "from": "trap",
+        "to": "future-bass",
+        "type": "influence"
+      },
+      {
+        "from": "jersey",
+        "to": "future-bass",
+        "type": "influence"
+      },
+      {
+        "from": "trap",
+        "to": "drill",
+        "type": "main"
+      },
+      {
+        "from": "ukg",
+        "to": "drill",
+        "type": "influence"
+      },
+      {
+        "from": "dance-pop",
+        "to": "mandopop",
+        "type": "influence"
+      },
+      {
+        "from": "rnb-soul",
+        "to": "mandopop",
+        "type": "influence"
+      },
+      {
+        "from": "jpop",
+        "to": "anison",
+        "type": "influence"
+      },
+      {
+        "from": "soundtrack",
+        "to": "anison",
+        "type": "influence"
+      },
+      {
+        "from": "synthpop",
+        "to": "vocaloid",
+        "type": "influence"
+      },
+      {
+        "from": "jpop",
+        "to": "vocaloid",
+        "type": "influence"
+      },
+      {
+        "from": "vocaloid",
+        "to": "hyperpop",
+        "type": "influence"
+      }
+    ]
+  }
+}
