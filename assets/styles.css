@@ -107,3 +107,6 @@
 
 /* Evolution fix: taller stage and fixed-height nodes prevent overlap. */
 .evolution-stage{min-width:1280px;height:1080px}.evolution-node{width:150px;height:42px;min-height:42px;padding:6px 8px;line-height:1.25}
+
+/* Genre page tabs + evolution navigation */
+.map-tabs{flex-wrap:wrap}.evolution-toolbar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 0;background:rgba(10,23,34,.94);backdrop-filter:blur(8px)}.evolution-era-jumps{display:flex;flex-wrap:wrap;gap:6px}.evolution-range-label{display:flex;align-items:center;gap:8px;color:var(--soft);font-size:12px;flex:1 1 220px}.evolution-range-label input{flex:1;accent-color:var(--mint)}.evolution-scroll{max-height:72vh;overflow:auto;cursor:grab;overscroll-behavior:contain}.evolution-scroll.dragging{cursor:grabbing}.evolution-eras{position:sticky;top:0;z-index:4;background:rgba(10,23,34,.92);backdrop-filter:blur(6px)}
