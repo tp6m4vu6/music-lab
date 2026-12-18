@@ -56,15 +56,32 @@ for (const genre of genreMap.genres || []) {
   if (!Array.isArray(genre.elements) || !Array.isArray(genre.tags)) errors.push(`曲風 ${genre.id} elements/tags 必須是陣列`);
   if (genre.galaxy && (!Number.isFinite(genre.galaxy.x) || !Number.isFinite(genre.galaxy.y))) errors.push(`曲風 ${genre.id} 星系座標不完整`);
 }
+const relationPairs = new Map();
 for (const [kind, relations] of Object.entries(genreMap.relations || {})) {
   for (const relation of relations) {
     if (!genreIds.has(relation.from) || !genreIds.has(relation.to)) errors.push(`曲風關係 ${kind} 找不到節點：${relation.from} → ${relation.to}`);
+    if (relation.from === relation.to) errors.push(`曲風關係 ${kind} 不可指向自己：${relation.from}`);
+    const pair = [relation.from, relation.to].sort().join('|');
+    if (relationPairs.has(pair)) errors.push(`曲風關係重複或分類矛盾：${pair}（${relationPairs.get(pair)} / ${kind}）`);
+    relationPairs.set(pair, kind);
   }
 }
 const evolutionIds = checkUnique(genreMap.evolution?.nodes || [], '演化節點');
 const eraIds = new Set((genreMap.evolution?.eras || []).map(era => era.id));
 for (const node of genreMap.evolution?.nodes || []) if (!eraIds.has(node.era)) errors.push(`演化節點 ${node.id} 年代不存在：${node.era}`);
-for (const edge of genreMap.evolution?.edges || []) if (!evolutionIds.has(edge.from) || !evolutionIds.has(edge.to)) errors.push(`演化關係找不到節點：${edge.from} → ${edge.to}`);
+const evolutionNodeById = new Map((genreMap.evolution?.nodes || []).map(node => [node.id, node]));
+const eraOrder = new Map((genreMap.evolution?.eras || []).map((era, index) => [era.id, index]));
+const evolutionPairs = new Set();
+for (const edge of genreMap.evolution?.edges || []) {
+  if (!evolutionIds.has(edge.from) || !evolutionIds.has(edge.to)) errors.push(`演化關係找不到節點：${edge.from} → ${edge.to}`);
+  if (edge.from === edge.to) errors.push(`演化關係不可指向自己：${edge.from}`);
+  const pair = `${edge.from}|${edge.to}`;
+  if (evolutionPairs.has(pair)) errors.push(`演化關係重複：${pair}`);
+  evolutionPairs.add(pair);
+  const fromEra = eraOrder.get(evolutionNodeById.get(edge.from)?.era);
+  const toEra = eraOrder.get(evolutionNodeById.get(edge.to)?.era);
+  if (fromEra > toEra) errors.push(`演化關係年代倒置：${edge.from} → ${edge.to}`);
+}
 checkUnique(theoryMap.categories || [], '理論分類');
 for (const category of theoryMap.categories || []) {
   requireFields(category, ['id', 'name', 'concepts'], `理論分類 ${category.id || '(無 id)'}`);

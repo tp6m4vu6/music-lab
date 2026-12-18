@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-18",
   "source": "Notion 曲風關係地圖（2026-12-16 校正版）",
   "syncRule": "新學到且確認值得長期保存的曲風，先更新本檔，再同步 Notion 三個互動圖；Anison、Vocaloid 等系統節點須標明非單一聲響曲風。",
   "genres": [
@@ -1805,10 +1805,6 @@
       },
       {
         "from": "jazz",
-        "to": "hiphop-trap"
-      },
-      {
-        "from": "jazz",
         "to": "dnb"
       },
       {
@@ -1878,10 +1874,6 @@
       {
         "from": "amapiano",
         "to": "hiphop-trap"
-      },
-      {
-        "from": "amapiano",
-        "to": "rnb"
       },
       {
         "from": "techno",
@@ -2166,7 +2158,7 @@
       {
         "id": "kpop",
         "name": "K-pop",
-        "era": "electronic"
+        "era": "digital"
       },
       {
         "id": "jpop",
@@ -2511,9 +2503,9 @@
         "type": "influence"
       },
       {
-        "from": "ukg",
-        "to": "dnb",
-        "type": "main"
+        "from": "dnb",
+        "to": "ukg",
+        "type": "influence"
       },
       {
         "from": "ukg",
@@ -2532,22 +2524,12 @@
       },
       {
         "from": "reggaeton",
-        "to": "baile-funk",
-        "type": "influence"
-      },
-      {
-        "from": "reggaeton",
         "to": "kpop",
         "type": "influence"
       },
       {
         "from": "afrobeats",
         "to": "amapiano",
-        "type": "influence"
-      },
-      {
-        "from": "afrobeats",
-        "to": "baile-funk",
         "type": "influence"
       },
       {
