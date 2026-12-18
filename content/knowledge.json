@@ -199,5 +199,35 @@
       "iv-v-vi-i-night-loop"
     ],
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "candidate-c-gmaj7d-emb-common-tone",
+    "category": "和弦進行",
+    "type": "個人發現／候選卡",
+    "title": "候選｜C → Gmaj7/D → Em/B：共同音不動，情緒慢慢變色",
+    "summary": "2026-12-17 第一次練習後自己試出的進行：C（C-E-G）→ D-F♯-G → Em（B-E-G）。中間可看成少了 B 的 Gmaj7/D；在 G 大調中是 IV → Imaj7 → vi，但低音 D 與大七度 F♯ 讓主和弦沒有完全落地，最後 Em/B 也不是穩定結束。",
+    "emotion": "有點悲傷的終結式感覺：事情好像結束了，但情緒還沒放下；表面順耳，仔細聽有一點捨不得。",
+    "application": "先照原樣彈兩遍，確認感覺還在；只往後接一個和弦，或在上方加兩個旋律音，判斷故事往哪裡走。感覺退了就停放，不必硬用。",
+    "status": "候選卡：個人聽感發現，尚未用進自己的片段或作品；待實際使用後再升級為正式知識卡",
+    "sourceArticleId": "iv-v-vi-i-night-loop",
+    "sourceTitle": "2026-12-17 第一次練習後自己試出的和弦進行（相關教材：IV–V–vi–I 夜晚循環）",
+    "tags": [
+      "候選卡",
+      "個人發現",
+      "共同音",
+      "Gmaj7/D",
+      "Em/B",
+      "未完成感",
+      "悲傷終結式"
+    ],
+    "practicePrompt": "重聽 C → Gmaj7/D → Em/B；感覺還在時，只接下一個和弦或加兩個旋律音，A/B 判斷保留或停放。",
+    "usedInOwnWork": false,
+    "useCount": 0,
+    "lastUsedAt": null,
+    "relatedIds": [
+      "iv-v-vi-i-night-loop",
+      "iv-v-vi-i-delayed-resolution"
+    ],
+    "updatedAt": "2026-12-18"
   }
 ]
